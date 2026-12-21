@@ -1,0 +1,5442 @@
+<!DOCTYPE html>
+<!-- saved from url=(0085)https://sfhshare-eventual-swan-d2giy4u3j340f4c3f.webapps.tcloudbase.com/?port=teacher -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第四单元 · 岁月芳华 —— 十四岁生日会节目方案设计</title>
+<link rel="preconnect" href="https://miaoda.feishu.cn/">
+<link rel="stylesheet" href="./index1_files/css2">
+<style>
+/* ================= 基础与主题 ================= */
+:root{
+  --paper:#F5EFE6;
+  --paper-2:#EAE0D5;
+  --paper-3:#FBF6EC;
+  --paper-card:#FCF8F0;
+  --ink:#3E3228;
+  --ink-soft:#5C4C3C;
+  --ink-mute:#8B7A66;
+  --gold:#8C6D46;
+  --gold-2:#B08A55;
+  --orange:#C0703C;
+  --green:#4C6152;
+  --line:#D9C9AF;
+  --line-soft:#E7DBC9;
+  --shadow:0 12px 30px rgba(84,63,40,.12);
+  --shadow-sm:0 6px 16px rgba(84,63,40,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+[hidden]{display:none !important;}
+html{background:#F2E9DB;}
+html,body{margin:0;padding:0;}
+body{
+  min-height:100vh;
+  color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC",STSong,"SimSun","Source Han Serif SC",serif;
+  font-size:15px;
+  line-height:1.7;
+  background:
+    radial-gradient(1100px 620px at 12% -8%, #FDF8EF 0%, rgba(253,248,239,0) 62%),
+    radial-gradient(900px 520px at 108% 2%, #F0E4D1 0%, rgba(240,228,209,0) 58%),
+    linear-gradient(180deg,#F7F2E9 0%,#F2E9DB 100%);
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  opacity:.5;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(140,109,70,.035) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(140,109,70,.028) 0 1px, transparent 1px 5px);
+}
+button{font-family:inherit;}
+input,textarea,select{font-family:inherit;}
+a{color:var(--gold);}
+
+/* ================= 顶部导航 ================= */
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:linear-gradient(180deg, rgba(247,242,233,.97), rgba(247,242,233,.86));
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 18px rgba(84,63,40,.06);
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;
+  padding:12px 22px 10px;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;}
+.brand-mark{
+  width:38px;height:46px;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.35;min-width:0;}
+.brand-unit{
+  font-size:13px;letter-spacing:.22em;color:var(--gold);
+  display:flex;align-items:center;gap:8px;
+}
+.brand-unit::after{
+  content:"";display:inline-block;width:34px;height:1px;
+  background:linear-gradient(90deg,var(--gold-2),transparent);
+}
+.brand-title{
+  font-size:18px;font-weight:600;color:var(--ink);letter-spacing:.04em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.brand-title i{font-style:normal;color:var(--gold-2);margin:0 6px;}
+.ver-chip{font-size:11.5px;color:#9B8A72;letter-spacing:.05em;border:1px solid var(--line);padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.45);white-space:nowrap;}
+.header-right{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.identity-chip{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:linear-gradient(180deg,#F8EEDC,#F1E2CB);
+  border:1px solid var(--line);
+  font-size:13.5px;color:var(--ink-soft);white-space:nowrap;
+}
+.identity-chip .dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--green);box-shadow:0 0 0 3px rgba(76,97,82,.14);
+  flex:0 0 auto;
+}
+.ghost-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:7px 15px;border-radius:9px;
+  border:1px solid var(--line);
+  background:#FBF5E9;color:var(--ink-soft);
+  font-size:13.5px;cursor:pointer;transition:.18s;
+}
+.ghost-btn:hover{background:#F6EBD8;border-color:var(--gold-2);color:var(--gold);}
+.ghost-btn.danger-ghost{color:#8C4A34;border-color:#D8BAA8;}
+.ghost-btn.danger-ghost:hover{background:#F7E5DC;border-color:#B9705A;}
+.primary-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 26px;border-radius:10px;border:1px solid transparent;
+  background:linear-gradient(180deg,#9A7A51,#7C5E3C);
+  color:#FCF6EA;font-size:15px;letter-spacing:.06em;cursor:pointer;
+  box-shadow:0 6px 16px rgba(124,94,60,.28);
+  transition:.18s;
+}
+.primary-btn:hover{filter:brightness(1.06);transform:translateY(-1px);}
+.primary-btn:active{transform:translateY(0);}
+.primary-btn.danger{background:linear-gradient(180deg,#B9705A,#94493A);box-shadow:0 6px 16px rgba(148,73,58,.25);}
+.primary-btn:disabled{opacity:.6;cursor:not-allowed;transform:none;}
+.icon-btn{
+  width:30px;height:30px;border-radius:8px;border:1px solid var(--line);
+  background:#FBF5E9;color:var(--ink-soft);cursor:pointer;font-size:16px;
+  display:flex;align-items:center;justify-content:center;line-height:1;
+}
+.icon-btn:hover{background:#F3E6D2;color:var(--gold);}
+
+/* ================= 通用卡片 ================= */
+.paper-card{
+  position:relative;
+  background:linear-gradient(180deg,var(--paper-card),#F7F0E3);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.paper-card::after{
+  content:"";
+  position:absolute;inset:6px;
+  border:1px solid rgba(140,109,70,.16);
+  border-radius:calc(var(--radius) - 6px);
+  pointer-events:none;
+}
+.section-title{
+  display:flex;align-items:center;gap:10px;
+  font-size:16px;font-weight:600;color:var(--ink);
+}
+.section-title::before{
+  content:"";width:4px;height:18px;border-radius:2px;
+  background:linear-gradient(180deg,var(--gold-2),var(--orange));
+}
+.ornament-line{
+  display:flex;align-items:center;gap:12px;color:var(--gold-2);
+  margin:8px 0 0;
+}
+.ornament-line i{display:block;height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line),transparent);}
+
+/* ================= 登录视图 ================= */
+.login-view{
+  position:relative;z-index:1;
+  max-width:1120px;margin:0 auto;padding:34px 20px 60px;
+}
+.login-card{
+  display:grid;grid-template-columns:1.02fr .98fr;
+  overflow:hidden;border-radius:18px;
+}
+.login-art{
+  position:relative;
+  padding:42px 38px 36px;
+  background:linear-gradient(155deg,#F6EBD9 0%,#EDDDC4 58%,#E6D3B6 100%);
+  border-right:1px solid var(--line);
+  overflow:hidden;
+}
+.login-art::before{
+  content:"";position:absolute;right:-60px;top:-60px;
+  width:220px;height:220px;border-radius:50%;
+  border:1px dashed rgba(140,109,70,.35);
+}
+.login-art::after{
+  content:"";position:absolute;left:-40px;bottom:-70px;
+  width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle, rgba(192,112,60,.16), transparent 68%);
+}
+.art-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.26em;color:var(--gold);
+}
+.art-kicker::before{content:"";width:26px;height:1px;background:var(--gold-2);}
+.art-title{
+  margin:16px 0 12px;
+  font-size:31px;line-height:1.45;font-weight:600;color:#3A2E24;letter-spacing:.06em;
+}
+.art-sub{
+  font-size:14px;color:var(--ink-soft);letter-spacing:.05em;
+}
+.art-icons{
+  display:flex;align-items:flex-end;gap:20px;
+  margin:26px 0 20px;opacity:.92;
+}
+.art-item{display:flex;flex-direction:column;align-items:center;gap:6px;}
+.art-item span{font-size:11px;color:var(--gold);letter-spacing:.16em;}
+.art-quote{
+  position:relative;
+  margin-top:auto;
+  padding:14px 16px 14px 18px;
+  border-left:2px solid var(--gold-2);
+  background:linear-gradient(90deg, rgba(255,255,255,.55), rgba(255,255,255,.16));
+  border-radius:0 8px 8px 0;
+  font-size:13.5px;color:var(--ink-soft);line-height:1.9;
+  font-family:"Kaiti SC",STKaiti,"KaiTi","Noto Serif SC",serif;
+}
+.login-form{padding:38px 40px 34px;display:flex;flex-direction:column;background:linear-gradient(180deg,#FBF5E8,#F4EAD8);}
+.login-form h2{
+  margin:0 0 4px;font-size:20px;letter-spacing:.08em;
+}
+.login-form p.hint{margin:0 0 18px;font-size:13px;color:var(--ink-mute);}
+.seg{
+  display:inline-flex;padding:4px;border-radius:10px;
+  background:#F0E6D5;border:1px solid var(--line-soft);
+  margin-bottom:22px;
+}
+.seg button{
+  flex:1;padding:9px 18px;border:0;border-radius:8px;background:transparent;white-space:nowrap;
+  font-size:14px;color:var(--ink-soft);cursor:pointer;transition:.18s;letter-spacing:.06em;
+}
+.seg button.on{
+  background:linear-gradient(180deg,#FCF7ED,#F6ECDA);
+  color:var(--gold);font-weight:600;
+  box-shadow:inset 0 0 0 1px rgba(140,109,70,.25), 0 2px 6px rgba(84,63,40,.08);
+}
+.login-field{margin-bottom:16px;}
+.login-field label{
+  display:block;font-size:13px;color:var(--ink-soft);letter-spacing:.08em;margin-bottom:6px;
+}
+.login-field input{
+  width:100%;padding:11px 14px;border-radius:9px;
+  border:1px solid var(--line);background:#FDFAF3;
+  font-size:15px;color:var(--ink);outline:none;transition:.18s;
+}
+.login-field input:focus{border-color:var(--gold-2);box-shadow:0 0 0 3px rgba(176,138,85,.16);}
+.login-msg{
+  min-height:22px;font-size:13px;color:#A65336;margin-bottom:6px;
+}
+.login-msg.ok{color:var(--green);}
+.login-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.demo-hint{
+  margin-top:18px;padding:12px 14px;border-radius:9px;
+  border:1px dashed var(--line);
+  background:rgba(255,255,255,.42);
+  font-size:12.5px;color:var(--ink-mute);line-height:1.9;
+}
+.demo-hint b{color:var(--gold);font-weight:600;letter-spacing:.04em;}
+.port-note{font-size:12px;color:#9B8A72;line-height:1.7;margin:14px 0 0;text-align:center;letter-spacing:.02em;}
+.register-panel{
+  margin-top:14px;padding:14px;border-radius:10px;
+  border:1px solid #D9B98F;background:#FBF1DF;font-size:13.5px;color:var(--ink-soft);
+}
+.register-panel .rp-actions{display:flex;gap:10px;margin-top:10px;}
+
+/* ================= 学生端 ================= */
+.student-view{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:24px 20px 70px;}
+.preview-banner{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  margin-bottom:16px;padding:11px 18px;border-radius:10px;
+  background:linear-gradient(90deg,#EFE0C6,#F5EBD9);
+  border:1px solid var(--line);font-size:13.5px;color:var(--ink-soft);
+}
+.qr-card{display:flex;gap:22px;align-items:center;padding:18px 22px;margin-bottom:16px;background:linear-gradient(180deg,#FBF6EC,#F6EFE2);border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 16px rgba(107,84,56,.06);}
+.qr-box{flex:0 0 auto;width:176px;height:176px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;}
+.qr-box svg{width:100%;height:auto;display:block;}
+.qr-info{flex:1;min-width:0;}
+.qr-info h3{margin:4px 0 6px;font-size:17px;color:var(--ink);font-weight:600;letter-spacing:.02em;}
+.qr-info p{margin:0 0 10px;font-size:12.5px;line-height:1.8;color:var(--ink-soft);}
+.qr-line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.qr-line code{font-size:11.5px;color:var(--ink-soft);background:rgba(140,109,70,.10);border:1px solid rgba(140,109,70,.16);padding:4px 9px;border-radius:6px;word-break:break-all;max-width:100%;}
+.qr-card.compact{padding:14px 18px;gap:18px;}
+.qr-card.compact .qr-box{width:132px;height:132px;padding:6px;}
+.qr-card.compact .qr-info h3{font-size:15px;margin:2px 0 4px;}
+.qr-card.compact .qr-info p{font-size:12px;line-height:1.7;margin-bottom:8px;}
+.qr-collapsed{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px;padding:10px 14px;background:rgba(140,109,70,.07);border:1px dashed var(--line);border-radius:10px;}
+.qr-collapsed-url{font-size:11.5px;color:var(--ink-mute);word-break:break-all;}
+@media (max-width:760px){.qr-card,.qr-collapsed{display:none;}}
+@media (max-width:980px){.qr-card{flex-direction:column;align-items:flex-start;} .qr-box{width:150px;height:150px;}}
+.student-head{
+  display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;
+  padding:22px 26px;
+}
+.sh-left h2{
+  margin:6px 0 4px;font-size:22px;letter-spacing:.08em;font-weight:600;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.24em;color:var(--gold);
+}
+.kicker::before{content:"";width:22px;height:1px;background:var(--gold-2);}
+.sh-left p{margin:2px 0 0;font-size:13.5px;color:var(--ink-mute);}
+.sh-right{display:flex;align-items:center;gap:16px;}
+.ring-wrap{display:flex;align-items:center;gap:12px;}
+.ring{
+  width:64px;height:64px;border-radius:50%;
+  background:conic-gradient(var(--gold) calc(var(--p) * 1%), #EADCC4 0);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+}
+.ring::before{
+  content:"";position:absolute;inset:7px;border-radius:50%;
+  background:linear-gradient(180deg,#FCF7ED,#F4EADA);
+  border:1px solid var(--line-soft);
+}
+.ring b{position:relative;z-index:1;font-size:17px;color:var(--gold);font-weight:600;}
+.ring b i{font-style:normal;font-size:11px;color:var(--ink-mute);}
+.ring-text{display:flex;flex-direction:column;line-height:1.6;}
+.ring-text strong{font-size:14px;}
+.ring-text span{font-size:12px;color:var(--ink-mute);}
+
+.lesson-tabs{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;
+  margin:18px 0 16px;
+}
+.tab{
+  position:relative;text-align:left;
+  padding:13px 14px 12px;border-radius:12px;
+  border:1px solid var(--line);
+  background:linear-gradient(180deg,#FBF6EC,#F5ECDC);
+  cursor:pointer;transition:.18s;
+  box-shadow:0 2px 8px rgba(84,63,40,.05);
+}
+.tab:hover{border-color:var(--gold-2);transform:translateY(-1px);}
+.tab.on{
+  background:linear-gradient(180deg,#F9EBD5,#F1DCC0);
+  border-color:var(--gold-2);
+  box-shadow:0 8px 18px rgba(140,109,70,.18);
+}
+.tab-no{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:11.5px;letter-spacing:.2em;color:var(--gold);
+}
+.tab-name{display:block;font-size:15px;font-weight:600;margin:3px 0 4px;letter-spacing:.03em;}
+.tab-status{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--ink-mute);}
+.tab-status .sdot{
+  width:7px;height:7px;border-radius:50%;background:#C9B79C;flex:0 0 auto;
+}
+.tab-status.done{color:var(--green);}
+.tab-status.done .sdot{background:var(--green);box-shadow:0 0 0 2px rgba(76,97,82,.16);}
+.tab.on .tab-status{color:var(--ink-soft);}
+
+.lesson-panel{padding:26px 30px 24px;}
+.lesson-head{position:relative;padding-bottom:14px;border-bottom:1px solid var(--line-soft);}
+.lesson-no{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.24em;color:var(--gold);
+}
+.lesson-no::before{content:"";width:20px;height:1px;background:var(--gold-2);}
+.lesson-title{
+  margin:8px 0 6px;font-size:19px;line-height:1.7;font-weight:600;letter-spacing:.03em;
+  font-family:"Kaiti SC",STKaiti,"KaiTi","Noto Serif SC",serif;
+}
+.lesson-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-mute);}
+.pill{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:2px 10px;border-radius:999px;font-size:11.5px;
+  border:1px solid var(--line);background:#FBF5E9;color:var(--ink-soft);
+}
+.pill.done{color:var(--green);border-color:#BCCBBC;background:#F1F5EF;}
+.lesson-intro{
+  position:relative;margin:16px 0 4px;padding:14px 18px 14px 20px;
+  border-radius:10px;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.62), rgba(255,255,255,.2));
+  border:1px dashed var(--line);
+  font-size:13.5px;color:var(--ink-soft);line-height:1.95;
+}
+.intro-mark{
+  display:inline-block;margin-right:8px;padding:0 7px;border-radius:4px;
+  background:rgba(192,112,60,.14);color:var(--orange);font-size:11.5px;letter-spacing:.14em;
+}
+
+/* ---- 字段 ---- */
+.task-form{margin-top:20px;display:flex;flex-direction:column;gap:20px;}
+.field{display:flex;flex-direction:column;gap:8px;}
+.field.wide{grid-column:1/-1;}
+.field-label{
+  font-size:14px;color:var(--ink-soft);letter-spacing:.04em;
+  display:flex;align-items:center;gap:4px;
+}
+.field-label .req{color:var(--orange);font-style:normal;font-size:13px;}
+.field-tip{font-size:12.5px;color:#8B7A66;line-height:1.7;margin:-3px 0 1px;letter-spacing:.02em;}
+.cmp-block{grid-column:1/-1;margin-top:4px;}
+.cmp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:9px;}
+.cmp-title{font-size:14px;color:var(--ink-soft);letter-spacing:.05em;}
+.cmp-title em{color:var(--orange);font-style:normal;font-size:13px;}
+.cmp-sync{font-family:inherit;font-size:12.5px;color:var(--gold);border:1px solid var(--line);background:#FBF6EC;border-radius:999px;padding:4px 13px;cursor:pointer;transition:.18s;}
+.cmp-sync:hover{border-color:var(--gold);background:#F7EEE0;}
+.cmp-note{font-size:12.5px;color:#9A6238;background:rgba(192,112,60,.09);border:1px dashed #D8C2A4;border-radius:7px;padding:8px 12px;margin-bottom:10px;line-height:1.75;}
+.cmp-wrap{overflow-x:auto;border:1.5px solid #D9CBB6;border-radius:8px;background:rgba(255,255,255,.42);box-shadow:inset 0 1px 0 rgba(255,255,255,.6);}
+.cmp-table{width:100%;border-collapse:collapse;min-width:660px;}
+.cmp-table th{font-size:12.5px;letter-spacing:.1em;color:var(--ink-soft);background:rgba(234,224,213,.55);padding:9px 12px;border-bottom:1.5px solid #D9CBB6;border-right:1px solid #E4D8C6;text-align:left;}
+.cmp-table th:last-child{border-right:0;}
+.cmp-table td{padding:11px 12px;border-bottom:1px solid #E8DCCA;border-right:1px solid #E8DCCA;vertical-align:top;font-size:14px;line-height:1.75;color:var(--ink);}
+.cmp-table tr:last-child td{border-bottom:0;}
+.cmp-table td:last-child{border-right:0;}
+.cmp-k{width:18%;font-weight:600;font-size:13.5px;color:var(--ink-soft);background:rgba(234,224,213,.34);}
+.cmp-draft{width:34%;background:rgba(250,245,236,.75);color:#6E5D4A;font-size:13.5px;}
+.cmp-opt{width:48%;}
+.cmp-none{color:#B3A18B;}
+.cmp-role-line{display:block;font-size:13px;color:#6E5D4A;}
+.cmp-plain{width:100%;font-size:13.5px;line-height:1.8;color:#5F5142;white-space:pre-wrap;word-break:break-word;}
+.cmp-input{width:100%;border:0;border-bottom:1.4px solid #DFD2BE;background:transparent;padding:4px 0;font-size:14.5px;color:var(--ink);outline:none;font-family:inherit;}
+.cmp-input:focus{border-color:var(--gold);background:rgba(255,255,255,.55);}
+.cmp-input::placeholder{color:#B7A78F;}
+.cmp-textarea{width:100%;border:1px solid #DFD2BE;border-radius:6px;background:rgba(255,255,255,.62);padding:9px 10px;font-size:14px;line-height:1.8;color:var(--ink);outline:none;resize:vertical;font-family:inherit;}
+.cmp-textarea:focus{border-color:var(--gold);background:#fff;}
+.cmp-textarea::placeholder{color:#B7A78F;}
+.cmp-deco{display:flex;align-items:baseline;gap:3px;}
+.cmp-deco > span{color:#8C6D46;font-size:14px;}
+.cmp-role{display:flex;align-items:baseline;gap:7px;margin-bottom:7px;}
+.cmp-role > span{flex:0 0 76px;font-size:12.5px;color:#8B7A66;white-space:nowrap;}
+.cmp-role .cmp-input{flex:1;min-width:60px;}
+@media (max-width:720px){
+  .cmp-table{min-width:0;table-layout:fixed;}
+  .cmp-table th:nth-child(2),.cmp-draft{display:none;}
+  .cmp-k{width:32%;}
+  .cmp-opt{width:68%;}
+  .cmp-table td,.cmp-table th{padding:9px;font-size:13px;}
+  .cmp-role > span{flex:0 0 56px;font-size:11.5px;}
+  .cmp-role .cmp-input{min-width:0;}
+}
+@media (max-width:560px){
+  .ver-chip{display:none;}
+  .cmp-role{flex-wrap:wrap;}
+  .cmp-role > span{flex:0 0 auto;}
+  .topbar-inner{flex-wrap:wrap;gap:8px;padding-top:8px;padding-bottom:8px;}
+  .brand{width:100%;}
+  .brand-unit span{white-space:nowrap;}
+  .header-right{width:100%;justify-content:flex-end;}
+}
+.field.err .field-label{color:#A65336;}
+.field.err .paper-input,.field.err .paper-textarea{border-color:#C0836A;background:#FDF3EE;}
+.paper-input{
+  width:100%;padding:8px 2px;border:0;border-bottom:1.5px solid var(--line);
+  background:transparent;font-size:15.5px;color:var(--ink);outline:none;transition:.18s;
+}
+.paper-input:focus{border-color:var(--gold);background:rgba(255,255,255,.55);}
+.paper-input::placeholder{color:#B7A78F;}
+.deco-input{display:flex;align-items:center;gap:6px;}
+.deco-input .deco{color:var(--gold);font-size:16px;flex:0 0 auto;}
+.paper-textarea{
+  width:100%;min-height:92px;padding:7px 12px;border-radius:8px;
+  border:1px solid var(--line);
+  background:
+    repeating-linear-gradient(180deg, transparent 0 30px, rgba(140,109,70,.13) 30px 31px),
+    #FDFAF2;
+  font-size:15px;color:var(--ink);line-height:31px;resize:vertical;outline:none;
+  transition:.18s;
+}
+.paper-textarea:focus{border-color:var(--gold-2);box-shadow:0 0 0 3px rgba(176,138,85,.14);}
+.paper-textarea::placeholder{color:#B7A78F;}
+.blank-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 34px;margin-top:2px;}
+.blank-row{display:flex;align-items:baseline;gap:10px;}
+.blank-label{
+  flex:0 0 auto;font-size:13.5px;color:var(--ink-soft);white-space:nowrap;
+  letter-spacing:.02em;
+}
+.blank-input{
+  flex:1;min-width:60px;padding:6px 2px;border:0;border-bottom:1.5px solid var(--line);
+  background:transparent;font-size:14.5px;color:var(--ink);outline:none;
+}
+.blank-input:focus{border-color:var(--gold);background:rgba(255,255,255,.5);}
+.pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;}
+.tag-group{display:flex;flex-wrap:wrap;gap:9px;}
+.tag{
+  position:relative;display:inline-flex;align-items:center;gap:6px;
+  padding:7px 15px;border-radius:999px;
+  border:1px solid var(--line);background:#FBF6EC;
+  font-size:14px;color:var(--ink-soft);cursor:pointer;
+  transition:.16s;user-select:none;
+}
+.tag:hover{border-color:var(--gold-2);background:#F7ECDA;}
+.tag input{
+  position:absolute;opacity:0;width:1px;height:1px;pointer-events:none;
+}
+.tag .box{
+  width:12px;height:12px;border:1px solid var(--gold-2);border-radius:3px;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:10px;line-height:1;color:transparent;flex:0 0 auto;
+}
+.tag.radio .box{border-radius:50%;}
+.tag.on{
+  background:linear-gradient(180deg,#9C7C52,#7E603C);
+  border-color:transparent;color:#FCF6EA;
+  box-shadow:0 4px 12px rgba(126,96,60,.22);
+}
+.tag.on .box{border-color:rgba(252,246,234,.8);color:#FCF6EA;}
+.other-line{display:flex;align-items:baseline;gap:8px;margin-top:2px;max-width:520px;}
+.other-line span{font-size:13px;color:var(--ink-mute);flex:0 0 auto;}
+.other-line input{
+  flex:1;border:0;border-bottom:1.5px solid var(--line);background:transparent;
+  padding:5px 2px;font-size:14px;color:var(--ink);outline:none;
+}
+.other-line input:focus{border-color:var(--gold);}
+.other-line.hide{display:none;}
+
+/* ---- 上传 ---- */
+.uploader{display:flex;flex-direction:column;gap:10px;}
+.up-zone{
+  position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:4px;padding:20px 16px;border-radius:11px;
+  border:1.5px dashed var(--line);background:rgba(255,255,255,.4);
+  cursor:pointer;text-align:center;transition:.18s;
+}
+.up-zone:hover,.up-zone.drag{border-color:var(--gold-2);background:#FBF2E2;}
+.up-zone svg{width:26px;height:26px;opacity:.7;}
+.up-text{font-size:14px;color:var(--ink-soft);}
+.up-link{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
+.up-hint{font-size:12px;color:var(--ink-mute);line-height:1.8;max-width:600px;}
+.up-progress{
+  display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;
+  background:#FAF2E2;border:1px solid var(--line-soft);font-size:12.5px;color:var(--ink-soft);
+}
+.up-progress.hidden{display:none;}
+.up-progress .bar{flex:1;height:6px;border-radius:3px;background:#EADCC4;overflow:hidden;}
+.up-progress .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold-2),var(--orange));transition:width .12s;}
+.file-list{display:flex;flex-direction:column;gap:9px;}
+.file-item{
+  display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:9px;
+  border:1px solid var(--line-soft);background:#FDF8EE;flex-wrap:wrap;
+}
+.file-item .fi-icon{
+  width:34px;height:34px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(180deg,#F3E5CF,#EDDCBF);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);
+  font-size:13px;letter-spacing:.02em;
+}
+.file-item .fi-main{flex:1;min-width:160px;display:flex;flex-direction:column;}
+.file-item .fi-name{font-size:13.5px;color:var(--ink);word-break:break-all;}
+.file-item .fi-meta{font-size:11.5px;color:var(--ink-mute);}
+.file-item audio{width:100%;max-width:420px;height:34px;}
+.file-item .fi-del{
+  border:1px solid var(--line);background:#FBF5E9;color:#8C4A34;
+  border-radius:7px;padding:4px 10px;font-size:12px;cursor:pointer;flex:0 0 auto;
+}
+.file-item .fi-del:hover{background:#F7E5DC;}
+.file-video{max-width:280px;max-height:170px;border-radius:8px;border:1px solid var(--line);background:#000;}
+.file-item .file-video{margin-top:4px;}
+.file-item .thumb{
+  width:66px;height:66px;object-fit:cover;border-radius:7px;
+  border:1px solid var(--line);flex:0 0 auto;
+}
+
+/* ---- 提交栏 ---- */
+.submit-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  margin-top:24px;padding-top:18px;border-top:1px dashed var(--line);
+}
+.submit-state{font-size:12.5px;color:var(--ink-mute);display:flex;flex-direction:column;gap:2px;}
+.submit-state b{color:var(--green);font-weight:600;}
+
+/* ================= 教师端 ================= */
+.teacher-view{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:24px 20px 70px;}
+.view-switch{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  margin-bottom:16px;
+}
+.view-switch .seg{margin:0;}
+.storage-chip{
+  margin-left:auto;font-size:11.5px;color:var(--ink-mute);
+  display:inline-flex;align-items:center;gap:6px;
+}
+.storage-chip .sdot{width:6px;height:6px;border-radius:50%;background:var(--green);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.stat-card{padding:16px 18px;border-radius:12px;}
+.stat-card .stat-label{
+  display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-mute);letter-spacing:.08em;
+}
+.stat-card .stat-value{
+  display:flex;align-items:baseline;gap:4px;margin-top:6px;
+  font-size:30px;font-weight:600;color:var(--gold);line-height:1.2;
+}
+.stat-card .stat-value i{font-style:normal;font-size:12px;color:var(--ink-mute);margin-left:4px;}
+.stat-card .stat-foot{font-size:11.5px;color:var(--ink-mute);margin-top:2px;}
+.lesson-progress{padding:20px 24px;margin-top:16px;}
+.lp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px;}
+.lp-item{display:flex;flex-direction:column;gap:6px;}
+.lp-head{display:flex;align-items:baseline;justify-content:space-between;font-size:13px;color:var(--ink-soft);}
+.lp-head b{font-size:15px;color:var(--gold);}
+.lp-bar{height:7px;border-radius:4px;background:#EADCC4;overflow:hidden;}
+.lp-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold-2),var(--orange));width:0;transition:width .4s;}
+.toolbar{padding:16px 20px;margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.toolbar .grow{flex:1;min-width:180px;}
+.paper-select,.paper-input-box{
+  padding:8px 12px;border-radius:9px;border:1px solid var(--line);
+  background:#FDFAF3;font-size:13.5px;color:var(--ink);outline:none;
+}
+.paper-select:focus,.paper-input-box:focus{border-color:var(--gold-2);}
+.group-list{margin-top:16px;display:flex;flex-direction:column;gap:12px;}
+.group-card{border-radius:12px;overflow:hidden;}
+.gc-head{
+  display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center;
+  padding:15px 20px;cursor:pointer;transition:.16s;
+}
+.gc-head:hover{background:rgba(255,255,255,.4);}
+.gc-name{display:flex;align-items:center;gap:9px;font-size:15.5px;font-weight:600;letter-spacing:.04em;}
+.gc-name .avatar{
+  width:30px;height:30px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(180deg,#EFE0C6,#E5D2B2);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12.5px;
+}
+.gc-dots{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.gc-dot{
+  display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--ink-mute);
+  padding:2px 9px;border-radius:999px;border:1px solid var(--line-soft);background:#FBF6EC;
+}
+.gc-dot.done{color:var(--green);border-color:#C3D1C1;background:#F2F6F0;}
+.gc-dot i{width:5px;height:5px;border-radius:50%;background:#C9B79C;}
+.gc-dot.done i{background:var(--green);}
+.gc-meta{font-size:11.5px;color:var(--ink-mute);white-space:nowrap;}
+.gc-actions{display:flex;align-items:center;gap:6px;}
+.chev{transition:.2s;color:var(--gold);font-size:13px;display:inline-block;}
+.group-card.open .chev{transform:rotate(180deg);}
+.gc-body{padding:0 20px 20px;border-top:1px dashed var(--line-soft);}
+.group-account{
+  display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+  margin:12px 0 2px;padding:8px 12px;border-radius:8px;
+  background:rgba(255,255,255,.45);border:1px dashed var(--line);
+  font-size:12.5px;color:var(--ink-mute);
+}
+.group-account b{color:var(--gold);font-weight:600;letter-spacing:.06em;}
+.sub-block{padding:16px 0 6px;border-bottom:1px dashed rgba(140,109,70,.16);}
+.sub-block:last-child{border-bottom:0;}
+.sb-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.sb-lesson{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);}
+.sb-lesson::before{content:"";width:3px;height:14px;border-radius:2px;background:var(--gold-2);}
+.sb-status{font-size:11.5px;color:var(--ink-mute);}
+.sb-status.done{color:var(--green);}
+.sb-fields{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px;}
+.kv{display:flex;gap:12px;align-items:baseline;font-size:13.5px;flex-wrap:wrap;}
+.kv-k{flex:0 0 auto;color:var(--ink-mute);font-size:12.5px;min-width:132px;letter-spacing:.02em;}
+.kv-v{color:var(--ink);word-break:break-word;}
+.kv.block{flex-direction:column;gap:4px;}
+.kv-p{
+  margin:0;padding:8px 12px;border-radius:8px;background:rgba(255,255,255,.5);
+  border-left:2px solid var(--line);font-size:13.5px;line-height:1.9;
+  white-space:pre-wrap;word-break:break-word;width:100%;
+}
+.mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px;width:100%;}
+.mini{display:flex;gap:8px;align-items:baseline;font-size:12.5px;flex-wrap:wrap;}
+.mini-k{color:var(--ink-mute);flex:0 0 auto;}
+.mini-v{color:var(--ink);border-bottom:1px dashed var(--line);flex:1;min-width:40px;}
+.chip-row{display:flex;flex-wrap:wrap;gap:6px;}
+.chip{
+  display:inline-flex;align-items:center;padding:2px 10px;border-radius:999px;
+  background:#F3E7D3;border:1px solid var(--line-soft);font-size:12.5px;color:var(--ink-soft);
+}
+.chip.other{background:#F1F5EF;border-color:#C3D1C1;color:var(--green);}
+.sb-empty{
+  margin-top:10px;padding:12px 14px;border-radius:8px;
+  background:rgba(255,255,255,.4);border:1px dashed var(--line);
+  font-size:12.5px;color:var(--ink-mute);text-align:center;
+}
+.audio-item{
+  display:flex;flex-direction:column;gap:6px;padding:10px 12px;border-radius:8px;
+  background:rgba(255,255,255,.55);border:1px solid var(--line-soft);
+}
+.audio-item .ai-name{font-size:12.5px;color:var(--ink-soft);word-break:break-all;}
+.audio-item audio{width:100%;height:34px;}
+.file-block{display:flex;flex-direction:column;gap:8px;width:100%;}
+.file-chip{
+  display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:8px;
+  background:#F7EEDD;border:1px solid var(--line-soft);
+  font-size:12.5px;color:var(--gold);text-decoration:none;
+}
+.img-row{display:flex;gap:10px;flex-wrap:wrap;}
+.img-row figure{margin:0;display:flex;flex-direction:column;gap:4px;}
+.img-row img{width:92px;height:92px;object-fit:cover;border-radius:8px;border:1px solid var(--line);}
+.img-row figcaption{font-size:11px;color:var(--ink-mute);max-width:92px;word-break:break-all;}
+.empty-state{
+  padding:44px 20px;text-align:center;color:var(--ink-mute);font-size:13.5px;
+}
+.empty-state b{display:block;font-size:15px;color:var(--ink-soft);margin-bottom:6px;}
+
+/* ================= 课时素材包（学生端） ================= */
+.material-box{
+  margin-top:18px;padding:15px 17px;border-radius:11px;
+  border:1px solid var(--line);
+  background:linear-gradient(180deg,#FBF4E6,#F5EAD6);
+}
+.mb-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.mb-title{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:var(--ink);}
+.mb-title::before{content:"";width:3px;height:15px;border-radius:2px;background:var(--gold-2);}
+.mb-count{font-size:11.5px;color:var(--ink-mute);}
+.mb-tools{display:flex;align-items:center;gap:10px;}
+.mb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:13px;align-items:start;}
+.mat-card{
+  display:flex;flex-direction:column;overflow:hidden;
+  border:1px solid var(--line-soft);border-radius:10px;background:#FDFAF2;
+}
+.mat-thumb{width:100%;height:124px;object-fit:cover;display:block;background:#EFE3CD;cursor:zoom-in;}
+.mat-video{width:100%;height:138px;background:#2B241C;display:block;}
+.mat-body{padding:9px 11px;display:flex;flex-direction:column;gap:4px;}
+.mat-tag-line{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.mat-tag{font-size:10.5px;letter-spacing:.12em;color:var(--gold);}
+.mat-scope{font-size:10.5px;color:var(--ink-mute);}
+.mat-name{font-size:13px;color:var(--ink);line-height:1.65;word-break:break-word;}
+.mat-desc{font-size:11.5px;color:var(--ink-mute);line-height:1.7;white-space:pre-wrap;}
+.mat-card audio{width:100%;height:34px;margin-top:2px;}
+.mat-text{
+  padding:10px 12px;font-size:12.5px;line-height:1.9;color:var(--ink-soft);
+  white-space:pre-wrap;max-height:200px;overflow:auto;
+  border-top:1px dashed var(--line-soft);
+}
+.mat-empty{
+  margin-top:12px;padding:16px;border-radius:8px;border:1px dashed var(--line);
+  background:rgba(255,255,255,.42);text-align:center;font-size:12.5px;color:var(--ink-mute);
+}
+.zoom-img{width:100%;max-height:66vh;object-fit:contain;border-radius:8px;background:#2B241C;}
+.modal-wide{max-width:880px;}
+
+/* ================= 教师端素材包管理 ================= */
+.mat-chip{
+  font-size:11.5px;color:var(--ink-soft);padding:3px 10px;border-radius:999px;
+  border:1px solid var(--line-soft);background:#FBF5E9;white-space:nowrap;
+}
+.mat-editor{padding:20px 22px;margin-top:16px;}
+.mat-form{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin-top:14px;}
+.mat-form .wide{grid-column:1/-1;}
+.mf2{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--ink-soft);}
+.mf2 input[type="text"],.mf2 select,.mf2 textarea{
+  padding:9px 12px;border-radius:8px;border:1px solid var(--line);
+  background:#FDFAF3;font-size:14px;color:var(--ink);outline:none;
+}
+.mf2 textarea{min-height:78px;resize:vertical;line-height:1.8;}
+.mf2 input:focus,.mf2 select:focus,.mf2 textarea:focus{
+  border-color:var(--gold-2);box-shadow:0 0 0 3px rgba(176,138,85,.14);
+}
+.up-mini{
+  padding:15px;border-radius:9px;border:1.5px dashed var(--line);
+  background:rgba(255,255,255,.45);text-align:center;
+  font-size:12.5px;color:var(--ink-mute);cursor:pointer;transition:.18s;
+}
+.up-mini:hover,.up-mini.drag{border-color:var(--gold-2);background:#FBF2E2;}
+.mat-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px;}
+.mat-manage{padding:20px 22px;margin-top:16px;}
+.mm-group{margin-top:16px;}
+.mm-group h4{margin:0 0 10px;font-size:13.5px;color:var(--ink-soft);display:flex;align-items:center;gap:8px;font-weight:600;}
+.mm-group h4::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--gold-2);}
+.mm-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;align-items:start;}
+.mat-del{
+  margin-top:6px;align-self:flex-start;border:1px solid var(--line);
+  background:#FBF5E9;color:#8C4A34;border-radius:7px;padding:3px 10px;
+  font-size:11.5px;cursor:pointer;
+}
+.mat-del:hover{background:#F7E5DC;}
+
+/* ================= 弹窗 / 提示 ================= */
+.modal-layer{position:fixed;inset:0;z-index:120;display:none;}
+.modal-layer.show{display:block;}
+.modal-mask{
+  position:absolute;inset:0;background:rgba(62,50,40,.38);backdrop-filter:blur(3px);
+  display:flex;align-items:center;justify-content:center;padding:20px;
+}
+.modal{
+  width:100%;max-width:440px;padding:22px 24px;border-radius:14px;
+  animation:pop .18s ease-out;
+}
+@keyframes pop{from{transform:translateY(8px) scale(.98);opacity:0;}to{transform:none;opacity:1;}}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.modal-head h3{margin:0;font-size:16.5px;letter-spacing:.04em;}
+.modal-desc{margin:10px 0 0;font-size:13.5px;color:var(--ink-soft);line-height:1.9;}
+.modal-body{margin-top:14px;display:flex;flex-direction:column;gap:12px;}
+.mf{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--ink-soft);}
+.mf input{
+  padding:9px 12px;border-radius:8px;border:1px solid var(--line);
+  background:#FDFAF3;font-size:14px;outline:none;
+}
+.mf input:focus{border-color:var(--gold-2);}
+.modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:18px;}
+.toast{
+  position:fixed;left:50%;bottom:34px;z-index:200;
+  transform:translate(-50%,16px);opacity:0;pointer-events:none;
+  padding:10px 20px;border-radius:10px;
+  background:linear-gradient(180deg,#FCF8F0,#F2E7D4);
+  border:1px solid var(--line);box-shadow:0 12px 30px rgba(84,63,40,.22);
+  font-size:13.5px;color:var(--ink);transition:.25s;max-width:80vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.toast.err{background:linear-gradient(180deg,#FCEFE9,#F7E1D6);border-color:#DDB49F;color:#8C4A34;}
+
+/* ================= 响应式 ================= */
+@media (max-width:1000px){
+  .login-card{grid-template-columns:1fr;}
+  .login-art{border-right:0;border-bottom:1px solid var(--line);padding:30px 26px 24px;}
+  .art-title{font-size:25px;}
+  .art-icons{gap:14px;margin:18px 0 14px;}
+  .student-head{grid-template-columns:1fr;}
+  .sh-right{justify-content:flex-start;}
+  .lesson-tabs{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .lp-grid{grid-template-columns:repeat(2,1fr);}
+  .blank-grid,.pair-grid{grid-template-columns:1fr;}
+  .mini-grid{grid-template-columns:repeat(2,1fr);}
+  .gc-head{grid-template-columns:1fr auto;gap:10px;}
+  .gc-dots{grid-column:1/-1;order:3;}
+  .gc-meta{order:4;grid-column:1/-1;}
+  .lesson-panel{padding:20px 18px;}
+}
+@media (max-width:620px){
+  .topbar-inner{padding:10px 14px;}
+  .brand-title{font-size:15px;white-space:normal;}
+  .identity-chip{font-size:12px;padding:5px 10px;}
+  .student-view,.teacher-view,.login-view{padding:16px 12px 50px;}
+  .lesson-title{font-size:17px;}
+  .gc-head{padding:13px 14px;}
+  .lesson-panel{padding:18px 15px;}
+  .kv-k{min-width:100%;}
+  .toolbar{padding:12px 14px;}
+  .toolbar .grow{min-width:100%;}
+}
+@media print{
+  .topbar,.toolbar,.submit-bar,.view-switch{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 64" width="34" height="44">
+          <rect x="6" y="4" width="36" height="6" rx="3" fill="#8C6D46" opacity=".55"></rect>
+          <rect x="6" y="54" width="36" height="6" rx="3" fill="#8C6D46" opacity=".55"></rect>
+          <path d="M10 12h28L24 30 10 12z" fill="#C0703C" opacity=".82"></path>
+          <path d="M10 52h28L24 34 10 52z" fill="none" stroke="#8C6D46" stroke-width="1.4"></path>
+          <path d="M16 50h16L24 40 16 50z" fill="#C0703C" opacity=".66"></path>
+          <path d="M24 30v10" stroke="#8C6D46" stroke-width="1.2"></path>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-unit"><span>第四单元 · 岁月芳华</span></span>
+        <span class="brand-title">十四岁生日会<i>·</i>节目方案设计</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="ver-chip" title="页面版本号">v2026.12.21-6</span>
+      <span class="identity-chip" id="identityChip"><span class="dot"></span><span id="identityText">未登录</span></span>
+      <button class="ghost-btn" id="logoutBtn" hidden="">退出登录</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 登录视图 ===== -->
+<main class="login-view" id="loginView">
+  <section class="login-card paper-card">
+    <div class="login-art">
+      <span class="art-kicker"><span>MUSIC · GRADE 8</span></span>
+      <h1 class="art-title">岁月有声<br>芳华有痕</h1>
+      <p class="art-sub">第四单元课后任务提交与课堂展示平台</p>
+      <div class="art-icons">
+        <div class="art-item">
+          <svg viewBox="0 0 64 72" width="42" height="48" aria-hidden="true">
+            <circle cx="32" cy="42" r="21" fill="#FBF6EC" stroke="#8C6D46" stroke-width="2"></circle>
+            <circle cx="32" cy="42" r="16" fill="none" stroke="#D9C9AF" stroke-width="1"></circle>
+            <path d="M32 28v14l10 6" stroke="#3E3228" stroke-width="1.5" fill="none"></path>
+            <circle cx="32" cy="42" r="2" fill="#C0703C"></circle>
+            <rect x="28" y="12" width="8" height="7" rx="2" fill="#8C6D46"></rect>
+            <path d="M34 16c4-3 9-2 10 3" stroke="#B08A55" stroke-width="1.2" fill="none"></path>
+            <path d="M12 26c-3 6-3 14 0 20M52 26c3 6 3 14 0 20" stroke="#B08A55" stroke-width="1" opacity=".6"></path>
+          </svg>
+          <span>怀表</span>
+        </div>
+        <div class="art-item">
+          <svg viewBox="0 0 44 60" width="34" height="46" aria-hidden="true">
+            <circle cx="14" cy="46" r="7" fill="none" stroke="#8C6D46" stroke-width="2"></circle>
+            <path d="M19 41V8" stroke="#8C6D46" stroke-width="2"></path>
+            <path d="M19 8c8 3 9 12 2 14" stroke="#C0703C" stroke-width="2.4" fill="none"></path>
+            <circle cx="19" cy="8" r="2" fill="#C0703C"></circle>
+          </svg>
+          <span>音符</span>
+        </div>
+        <div class="art-item">
+          <svg viewBox="0 0 72 44" width="58" height="38" aria-hidden="true">
+            <rect x="1" y="1" width="70" height="42" rx="3" fill="#FBF6EC" stroke="#8C6D46" stroke-width="1.4"></rect>
+            <g fill="#8C6D46" opacity=".5">
+              <rect x="4" y="5" width="5" height="4" rx="1"></rect><rect x="4" y="13" width="5" height="4" rx="1"></rect>
+              <rect x="4" y="21" width="5" height="4" rx="1"></rect><rect x="4" y="29" width="5" height="4" rx="1"></rect>
+              <rect x="63" y="5" width="5" height="4" rx="1"></rect><rect x="63" y="13" width="5" height="4" rx="1"></rect>
+              <rect x="63" y="21" width="5" height="4" rx="1"></rect><rect x="63" y="29" width="5" height="4" rx="1"></rect>
+            </g>
+            <g stroke="#C0703C" stroke-width="1" opacity=".7">
+              <path d="M12 12h48M12 18h48M12 24h48M12 30h48"></path>
+            </g>
+            <circle cx="22" cy="18" r="3" fill="#4C6152"></circle><path d="M25 18V8" stroke="#4C6152" stroke-width="1.2"></path>
+            <circle cx="40" cy="24" r="3" fill="#4C6152"></circle><path d="M43 24V14" stroke="#4C6152" stroke-width="1.2"></path>
+          </svg>
+          <span>胶片与五线谱</span>
+        </div>
+      </div>
+      <p class="art-quote">有些声音和旋律，会把我们轻轻带回<br>最柔软的那段时光。</p>
+    </div>
+
+    <div class="login-form">
+      <div id="loginPane">
+      <h2>教师端登录</h2>
+      <p class="hint">查看全班各小组四课时提交情况、试听音频、导出数据</p>
+      <div class="login-field">
+        <label for="ttName">教师账号</label>
+        <input id="ttName" type="text" value="teacher" autocomplete="off">
+      </div>
+      <div class="login-field">
+        <label for="ttPw">登录密码</label>
+        <input id="ttPw" type="password" placeholder="请输入教师密码" autocomplete="off">
+      </div>
+      <div class="login-msg" id="lgMsg"></div>
+      <div class="login-actions">
+        <button class="primary-btn" id="ttSubmit">进入教师端</button>
+      </div>
+      <div class="demo-hint">教师账号：<b>teacher</b> / <b>888888</b><br>教师端数据保存在云端，任何设备打开教师端都能看到同一份数据与素材包。</div>
+      <p class="port-note">这里是教师端入口，学生请使用学生专用入口链接进入。</p>
+    </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== 学生端 ===== -->
+<main class="student-view" id="studentView" hidden=""></main>
+
+<!-- ===== 教师端 ===== -->
+<main class="teacher-view" id="teacherView" hidden=""></main>
+
+<!-- ===== 弹层与提示 ===== -->
+<div class="modal-layer" id="modalLayer"></div>
+<div class="toast" id="toast"><span></span></div>
+<input type="file" id="importFile" accept="application/json,.json" hidden="">
+<input type="file" id="matImportFile" accept="application/json,.json" hidden="">
+
+<script>
+/* QR Code Generator (MIT) — Kazuhiko Arase, https://github.com/kazuhikoarase/qrcode-generator */
+//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(row * cellSize, col * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+
+</script>
+<script src="./index1_files/sdk.js.下载"></script>
+<script>
+/* =========================================================
+   1. 课时与表单结构定义
+   ========================================================= */
+const LESSONS = [
+  {
+    id: 1,
+    tab: '第一课时',
+    short: '声音素材搜集',
+    title: '第一课时课后任务：寻找童年时光的一段声音素材，说说声音背后珍藏的童年时光',
+    intro: '素材形式：录音 / 已有音频，时长建议 10~30 秒；举例：风吹树叶声、翻书声、校园脚步声、家人一句问候、海浪声、风铃、熟悉铃声、音乐旋律、粉笔在黑板上书写的沙沙声等等，也可组合如“翻书声 + 淡淡的雨声”……',
+    fields: [
+      { k: 'soundName', t: 'text', label: '① 声音素材名称', req: true, ph: '如：翻书声 + 淡淡的雨声' },
+      { k: 'memory', t: 'textArea', label: '② 这段声音素材让你想起哪段时光', req: true, rows: 4,
+        ph: '写下那个画面：谁在身边、光线是什么颜色、空气里的味道、当时的心情……' },
+      { k: 'files', t: 'files', label: '③ 上传声音素材 / 相关材料', accept: 'audio/*,video/*,image/*,.mp3,.wav,.m4a,.aac,.ogg,.mp4,.mov,.webm,.pdf,.doc,.docx,.ppt,.pptx,.txt', multiple: true,
+        hint: '音频、视频、图片、文档均可上传，可一次选多个，单个文件不超过 20MB；音频、视频提交后可在线播放' }
+    ]
+  },
+  {
+    id: 2,
+    tab: '第二课时',
+    short: '背景音乐适配',
+    title: '为童年时光故事的分享选配合适的背景音乐，说明理由',
+    intro: '结合第一课时收集的 1~2 件童年珍藏故事，为你的故事分享匹配一首合适的背景音乐，为十四岁生日会节目做准备。可选范围：① 本节课所学《往日时光》《被遗忘的时光》；② 教材中所学习的音乐作品；③ 课后其他匹配的音乐作品。',
+    fields: [
+      { k: 'musicName', t: 'text', label: '我选用的背景音乐是', req: true, deco: ['《', '》'], ph: '填写曲名' },
+      { k: 'story', t: 'textArea', label: '我对应的童年故事（根据上节课所写简要概述）', req: true, rows: 3,
+        ph: '简述故事的时间、人物与关键瞬间' },
+      { k: 'storyType', t: 'tags', label: '故事类型', options: ['自我成长', '家人亲情', '同伴友谊', '师长恩情'],
+        allowOther: true, otherPh: '其他类型，请注明' },
+      { k: 'storyMood', t: 'tags', label: '故事情绪', options: ['温暖治愈', '自省成长', '淡淡忧伤', '憧憬期待'],
+        allowOther: true, otherPh: '其他情绪，请注明' },
+      { k: 'analysis', t: 'blanks', label: '请结合本节课学习内容，填写以下内容，说说你所选背景音乐的适配理由：', items: [
+        { k: 'tempo', label: '所选音乐速度' }, { k: 'dynamics', label: '所选音乐力度' },
+        { k: 'melody', label: '所选音乐旋律' }, { k: 'rhythm', label: '所选音乐节奏' },
+        { k: 'emotion', label: '所选音乐情绪' }, { k: 'mode', label: '所选音乐调式' }
+      ] },
+      { k: 'timbre', t: 'pair', label: '选用的人声音色 / 选用的乐器', keys: ['timbre', 'instrument'],
+        keyLabels: ['人声音色', '乐器'], phs: ['如：女中音、童声', '如：钢琴、口琴、吉他'] },
+      { k: 'files', t: 'files', label: '上传背景音乐试听片段 / 相关材料', accept: 'audio/*,video/*,image/*,.mp3,.wav,.m4a,.aac,.ogg,.mp4,.mov,.webm,.pdf,.doc,.docx,.ppt,.pptx,.txt', multiple: true,
+        hint: '音频、视频、图片、文档均可上传，可一次选多个，单个文件不超过 20MB；音频、视频提交后可在线播放' }
+    ]
+  },
+  {
+    id: 3,
+    tab: '第三课时',
+    short: '节目方案初稿设计',
+    title: '完成“岁月芳华·十四岁生日会”节目方案初稿设计',
+    intro: '结合本节课所学《声声慢》，把诗词文字里的情感先转化为音乐表达，再把这份思路迁移到本组节目：给节目取名，定下表演形式与时长，把分工落到人，再用一段话说清节目的核心意象、故事与情感基调，并写明选用的声音素材。',
+    fields: [
+      { k: 'programName', t: 'text', label: '节目名称', req: true, deco: ['《', '》'], ph: '为节目取一个名字' },
+      { k: 'formType', t: 'text', label: '表演形式', req: true, ph: '如：小合唱 + 朗诵 / 器乐伴奏 + 独唱 / 音乐情景剧' },
+      { k: 'duration', t: 'text', label: '时长', req: true, ph: '如：4 分 30 秒' },
+      { k: 'division', t: 'blanks', label: '小组分工', req: true, items: [
+        { k: 'roleLeader', label: '节目负责人', ph: '姓名' },
+        { k: 'rolePerformer', label: '表演者', ph: '姓名' },
+        { k: 'roleSound', label: '音响师', ph: '姓名' },
+        { k: 'roleArt', label: '艺术指导', ph: '姓名' },
+        { k: 'roleOther', label: '其他', ph: '道具、灯光、PPT 等，没有可不填', req: false }
+      ] },
+      { k: 'concept', t: 'textArea', label: '内容概述', req: true, rows: 4,
+        ph: '围绕“……”的核心意象，讲述了……的故事，营造了……的氛围意境……／表达……情感基调' },
+      { k: 'soundMaterial', t: 'text', label: '选用配乐', req: true,
+        tip: '写出节目选用的配乐：可关联第一课时的声音素材与第二课时的背景音乐，并说明它们出现在节目的哪个位置',
+        ph: '如：第一课时“翻书声 + 雨声”开场，第二课时《往日时光》作中段，结尾收在风铃' },
+      { k: 'soundFiles', t: 'files', label: '配乐试听 / 初稿小样（可选）',
+        accept: 'audio/*,video/*,image/*,.mp3,.wav,.m4a,.aac,.ogg,.mp4,.mov,.webm,.pdf,.doc,.docx,.ppt,.pptx,.txt', multiple: true,
+        hint: '音频、视频、图片、文档均可上传，可一次选多个，单个文件不超过 20MB；提交后可在线播放' }
+    ]
+  },
+  {
+    id: 4,
+    tab: '第四课时',
+    short: '节目方案优化与排演',
+    title: '“岁月芳华·十四岁生日会”节目方案优化与排演',
+    intro: '结合《梨花又开放》中眷恋故土、思念母亲、铭记养育之恩的情感，体悟对生命与时光的珍视，感知“回忆故乡”到“重返故乡”的情感递增与表演形式的层层深入。请完成十四岁生日会节目终稿的立意提升与优化整合，开展排演与互评，并完成单元总结与价值升华。',
+    fields: [
+      { k: 'compare', t: 'compare', label: '初稿 / 优化 对比', req: true },
+      { k: 'unitSummary', t: 'textArea', label: '单元总结与十四岁成长感悟', req: false, rows: 4,
+        tip: '珍视生命与时光、铭记养育之恩，写下对美好生命真谛的价值升华',
+        ph: '四节课从一段声音、一首背景音乐，到一份完整的节目方案……十四岁，是把被照顾的日子慢慢交回自己手里的开始……' },
+      { k: 'files', t: 'files', label: '终稿排演音频 / 视频 / 图片 / 文档',
+        accept: 'audio/*,video/*,image/*,.mp3,.wav,.m4a,.aac,.ogg,.mp4,.mov,.webm,.pdf,.doc,.docx,.ppt,.pptx,.txt', multiple: true,
+        hint: '可上传排演录音、录像、排练照片、方案文档等，可一次选多个，单个不超过 20MB；音频、视频提交后可在线播放' }
+    ]
+  }
+
+];
+
+const CN_NUM = ['一', '二', '三', '四'];
+const DEFAULT_GROUPS = [
+  { name: '成长组', password: '123456' },
+  { name: '师长组', password: '123456' },
+  { name: '友情组', password: '123456' },
+  { name: '亲情组', password: '123456' }
+];
+const GROUP_ORDER = ['成长组', '师长组', '友情组', '亲情组'];
+const LEGACY_GROUPS = { '第一小组': '成长组', '第二小组': '师长组', '第三小组': '友情组', '第四小组': '亲情组' };
+const TEACHER_ACCOUNT = 'teacher';
+const TEACHER_PASSWORD = '888888';
+const MAX_FILE = 6 * 1024 * 1024;
+const MAX_MAT = 40 * 1024 * 1024;
+const PORT = (function () {
+  try {
+    const q = (new URLSearchParams(location.search).get('port') || '').toLowerCase();
+    if (q === 'teacher' || q === 'student') return q;
+    if (/teacher/i.test(location.hash || '')) return 'teacher';
+  } catch (e) {}
+  return 'student';
+})();
+
+/* =========================================================
+   2. 数据层：腾讯云开发（跨设备共享）+ 本机 IndexedDB 回退
+   ========================================================= */
+const CLOUD_ENV = 'eventual-swan-d2giy4u3j340f4c3f';
+const KEY_PREFIX = { groups: 'g:', subs: 's:', materials: 'm:' };
+
+const LocalStore = {
+  mode: 'local',
+  db: null,
+  async init() {
+    try {
+      if (!window.indexedDB) throw new Error('no indexedDB');
+      this.db = await new Promise((resolve, reject) => {
+        let req;
+        try { req = indexedDB.open('sfh_2026_db', 2); } catch (e) { return reject(e); }
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains('groups')) db.createObjectStore('groups', { keyPath: 'name' });
+          if (!db.objectStoreNames.contains('subs')) db.createObjectStore('subs', { keyPath: 'id' });
+          if (!db.objectStoreNames.contains('materials')) db.createObjectStore('materials', { keyPath: 'id' });
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error || new Error('open failed'));
+        req.onblocked = () => reject(new Error('blocked'));
+      });
+      this.mode = 'idb';
+      return 'idb';
+    } catch (e) {
+      this.mode = 'ls';
+      return 'ls';
+    }
+  },
+  _lsRead() {
+    try {
+      const raw = localStorage.getItem('sfh_2026_store');
+      const obj = raw ? JSON.parse(raw) : null;
+      if (!obj || !Array.isArray(obj.groups) || !Array.isArray(obj.subs)) return { groups: [], subs: [], materials: [] };
+      if (!Array.isArray(obj.materials)) obj.materials = [];
+      return obj;
+    } catch (e) { return { groups: [], subs: [], materials: [] }; }
+  },
+  _lsWrite(obj) { localStorage.setItem('sfh_2026_store', JSON.stringify(obj)); },
+  _lsArr(d, storeName) {
+    return storeName === 'groups' ? d.groups : storeName === 'subs' ? d.subs : d.materials;
+  },
+  async all(storeName) {
+    if (this.mode === 'idb') {
+      return new Promise((resolve, reject) => {
+        const tx = this.db.transaction(storeName, 'readonly');
+        const req = tx.objectStore(storeName).getAll();
+        req.onsuccess = () => resolve(req.result || []);
+        req.onerror = () => reject(req.error);
+      });
+    }
+    return this._lsArr(this._lsRead(), storeName).slice();
+  },
+  async put(storeName, obj) {
+    if (this.mode === 'idb') {
+      return new Promise((resolve, reject) => {
+        const tx = this.db.transaction(storeName, 'readwrite');
+        tx.objectStore(storeName).put(obj);
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+    const d = this._lsRead();
+    const arr = this._lsArr(d, storeName);
+    const key = storeName === 'groups' ? 'name' : 'id';
+    const idx = arr.findIndex(x => x[key] === obj[key]);
+    if (idx >= 0) arr[idx] = obj; else arr.push(obj);
+    this._lsWrite(d);
+    return true;
+  },
+  async remove(storeName, keyName, keyValue) {
+    if (this.mode === 'idb') {
+      return new Promise((resolve, reject) => {
+        const tx = this.db.transaction(storeName, 'readwrite');
+        tx.objectStore(storeName).delete(keyValue);
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+    const d = this._lsRead();
+    const arr = this._lsArr(d, storeName);
+    const i = arr.findIndex(x => x[keyName] === keyValue);
+    if (i >= 0) arr.splice(i, 1);
+    this._lsWrite(d);
+    return true;
+  },
+  async clearAll() {
+    if (this.mode === 'idb') {
+      return new Promise((resolve, reject) => {
+        const tx = this.db.transaction(['groups', 'subs', 'materials'], 'readwrite');
+        tx.objectStore('groups').clear();
+        tx.objectStore('subs').clear();
+        tx.objectStore('materials').clear();
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+    this._lsWrite({ groups: [], subs: [], materials: [] });
+    return true;
+  },
+  async sync() { return true; }
+};
+
+const CloudStore = {
+  mode: 'cloud',
+  app: null, db: null,
+  cache: new Map(),   // key -> doc
+  meta: new Map(),    // key -> updated_at
+  async init() {
+    if (!window.CBX) throw new Error('SDK 未加载');
+    this.app = CBX.init({ env: CLOUD_ENV });
+    const auth = this.app.auth();
+    await auth.signInAnonymously();
+    this.db = this.app.rdb();
+    return await this.sync();
+  },
+  async sync() {
+    const meta = await this.db.from('sfh_docs').select('id,updated_at');
+    if (meta.error) throw new Error(meta.error.message || '读取云端失败');
+    const remote = new Map();
+    for (const row of (meta.data || [])) remote.set(row.id, row.updated_at);
+
+    for (const id of [...this.cache.keys()]) if (!remote.has(id)) { this.cache.delete(id); this.meta.delete(id); }
+
+    const need = [];
+    for (const [id, ts] of remote) if (this.meta.get(id) !== ts) need.push(id);
+
+    for (let i = 0; i < need.length; i += 40) {
+      const batch = need.slice(i, i + 40);
+      const r = await this.db.from('sfh_docs').select('*').in('id', batch);
+      if (r.error) throw new Error(r.error.message || '读取云端失败');
+      for (const row of (r.data || [])) {
+        this.cache.set(row.id, row.doc);
+        this.meta.set(row.id, remote.get(row.id) || row.updated_at);
+      }
+    }
+    for (const id of need) if (!this.cache.has(id)) this.meta.set(id, remote.get(id)); // 已被云端删除的短暂状态
+    for (const [id, ts] of remote) if (!this.meta.has(id)) this.meta.set(id, ts);
+    return this.cache;
+  },
+  async all(storeName) {
+    const p = KEY_PREFIX[storeName];
+    const out = [];
+    this.cache.forEach((doc, k) => { if (k.indexOf(p) === 0) out.push(doc); });
+    return out;
+  },
+  async put(storeName, obj) {
+    const key = KEY_PREFIX[storeName] + (storeName === 'groups' ? obj.name : obj.id);
+    const stamp = new Date().toISOString();
+    const r = await this.db.from('sfh_docs').upsert([{ id: key, doc: obj, updated_at: stamp }]);
+    if (r.error) throw new Error(r.error.message || '云端保存失败');
+    this.cache.set(key, obj);
+    this.meta.set(key, stamp);
+    return true;
+  },
+  async remove(storeName, keyName, keyValue) {
+    const key = KEY_PREFIX[storeName] + keyValue;
+    const r = await this.db.from('sfh_docs').delete().eq('id', key);
+    if (r.error) throw new Error(r.error.message || '云端删除失败');
+    this.cache.delete(key);
+    this.meta.delete(key);
+    return true;
+  },
+  async clearAll() {
+    const ids = [...this.cache.keys()];
+    for (const id of ids) {
+      const r = await this.db.from('sfh_docs').delete().eq('id', id);
+      if (r.error) throw new Error(r.error.message || '云端清空失败');
+    }
+    this.cache.clear(); this.meta.clear();
+    return true;
+  }
+};
+
+const Store = {
+  impl: null,
+  async init() {
+    if (window.CBX) {
+      try {
+        await CloudStore.init();
+        this.impl = CloudStore;
+        return 'cloud';
+      } catch (e) {
+        console.warn('[cloud] 回退本机存储：', e && e.message);
+      }
+    }
+    this.impl = LocalStore;
+    return await LocalStore.init();
+  },
+  get isCloud() { return this.impl === CloudStore; },
+  /* 云端断线后自动重连：连上后把本机已有数据补传，再切到云端 */
+  _up: false, _rt: null, _tries: 0,
+  async upgradeToCloud() {
+    if (!window.CBX || this.isCloud || this._up) return this.isCloud;
+    this._up = true;
+    try {
+      await Promise.race([
+        CloudStore.init(),
+        new Promise((_, rej) => setTimeout(() => rej(new Error('连接云端超时')), 40000))
+      ]);
+      let localG = [], localS = [], localM = [];
+      try {
+        localG = await LocalStore.all('groups');
+        localS = await LocalStore.all('subs');
+        localM = await LocalStore.all('materials');
+      } catch (e) {}
+      const pull = [
+        ...localG.map(g => ['groups', g.name, g]),
+        ...localS.map(s => ['subs', s.groupName + '::' + s.lesson, s]),
+        ...localM.map(m => ['materials', m.id, m])
+      ];
+      for (const [type, keyName, obj] of pull) {
+        const key = KEY_PREFIX[type] + keyName;
+        if (!CloudStore.cache.has(key)) { try { await CloudStore.put(type, obj); } catch (e) {} }
+      }
+      this.impl = CloudStore;
+      state.storage = 'cloud';
+      await refreshData();
+      render();
+      toast('已连接云端，本机数据已补传');
+      return true;
+    } catch (e) {
+      console.warn('[cloud] 重连失败：', e && e.message);
+      return false;
+    } finally { this._up = false; }
+  },
+  startCloudRetry() {
+    if (this._rt || !window.CBX) return;
+    this._rt = setInterval(async () => {
+      if (this.isCloud) { clearInterval(this._rt); this._rt = null; return; }
+      if (this._tries > 60) { clearInterval(this._rt); this._rt = null; return; }
+      this._tries++;
+      await this.upgradeToCloud();
+    }, 10000);
+  },
+  all(n) { return this.impl.all(n); },
+  put(n, o) { return this.impl.put(n, o); },
+  remove(n, k, v) { return this.impl.remove(n, k, v); },
+  clearAll() { return this.impl.clearAll(); },
+  sync() { return this.impl.sync ? this.impl.sync() : Promise.resolve(true); }
+};
+
+/* =========================================================
+   3. 全局状态
+   ========================================================= */
+const state = {
+  view: 'login',
+  loginTab: PORT,
+  user: null,
+  teacherUser: null,
+  preview: { active: false, group: '' },
+  lesson: 1,
+  form: {},
+  groups: [],
+  subs: [],
+  materials: [],
+  tLesson: 'all',
+  teacherPane: 'manage',
+  qrOpen: true,
+  tQrOpen: true,
+  tQ: '',
+  open: '',
+  pendingGroup: null,
+  storage: 'idb'
+};
+
+/* =========================================================
+   4. 工具函数
+   ========================================================= */
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function deepClone(o) { return JSON.parse(JSON.stringify(o)); }
+function fmtTime(ts) {
+  if (!ts) return '';
+  const d = new Date(ts), p = n => String(n).padStart(2, '0');
+  return `${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+function sizeText(b) {
+  if (!b) return '0 B';
+  if (b < 1024) return b + ' B';
+  if (b < 1048576) return (b / 1024).toFixed(0) + ' KB';
+  return (b / 1048576).toFixed(1) + ' MB';
+}
+function getSub(groupName, lessonId) {
+  return state.subs.find(s => s.groupName === groupName && s.lesson === lessonId) || null;
+}
+function groupSubs(groupName) {
+  return state.subs.filter(s => s.groupName === groupName);
+}
+function lessonById(id) { return LESSONS.find(l => l.id === id); }
+function findField(lid, k) {
+  const l = lessonById(lid);
+  return l ? l.fields.find(f => f.k === k || (f.keys && f.keys.includes(k))) : null;
+}
+function toast(msg, type) {
+  const el = document.getElementById('toast');
+  el.querySelector('span').textContent = msg;
+  el.className = 'toast show' + (type === 'err' ? ' err' : '');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => { el.className = 'toast'; }, 2600);
+}
+function readFileAsDataURL(file, onProgress) {
+  return new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onprogress = e => { if (e.lengthComputable && onProgress) onProgress(Math.round(e.loaded / e.total * 100)); };
+    fr.onload = () => resolve(fr.result);
+    fr.onerror = () => reject(fr.error || new Error('read failed'));
+    fr.readAsDataURL(file);
+  });
+}
+function download(filename, text) {
+  const blob = new Blob([text], { type: 'application/json;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+function fileKind(f) {
+  const type = f.type || '';
+  const name = (f.name || '').toLowerCase();
+  if (type.startsWith('audio/') || /\.(mp3|wav|m4a|aac|ogg|flac)$/.test(name)) return 'audio';
+  if (type.startsWith('image/') || /\.(png|jpg|jpeg|gif|webp|bmp)$/.test(name)) return 'image';
+  if (type.startsWith('video/') || /\.(mp4|mov|webm|mkv|avi|m4v)$/.test(name)) return 'video';
+  return 'file';
+}
+
+/* =========================================================
+   5. 表单数据初始化
+   ========================================================= */
+function ensureForm(lid) {
+  if (state.form[lid]) return state.form[lid];
+  const sub = state.user && state.user.role === 'student' ? getSub(state.user.name, lid) : null;
+  const data = sub && sub.data ? sub.data : {};
+  const out = {};
+  lessonById(lid).fields.forEach(f => {
+    if (f.t === 'tags') {
+      out[f.k] = Array.isArray(data[f.k]) ? data[f.k].slice() : [];
+      out[f.k + '_other'] = data[f.k + '_other'] || '';
+    } else if (f.t === 'files') {
+      out[f.k] = Array.isArray(data[f.k]) ? deepClone(data[f.k]) : [];
+    } else if (f.t === 'compare') {
+      CMP_KEYS.forEach(kk => { out[kk] = data[kk] || ''; });
+    } else if (f.t === 'pair') {
+      f.keys.forEach(kk => { out[kk] = data[kk] || ''; });
+    } else if (f.t === 'blanks') {
+      f.items.forEach(it => { out[it.k] = data[it.k] || ''; });
+    } else {
+      out[f.k] = data[f.k] || '';
+    }
+  });
+  state.form[lid] = out;
+  return out;
+}
+
+/* =========================================================
+   6. 登录视图
+   ========================================================= */
+function renderLoginPane() {
+  const pane = document.getElementById('loginPane');
+  if (state.loginTab === 'student') {
+    pane.innerHTML = `
+      <h2>小组登录</h2>
+      <p class="hint">输入小组名称与密码，进入本组四个课时的课后任务单</p>
+      <div class="login-field">
+        <label for="lgName">小组名称</label>
+        <input id="lgName" type="text" placeholder="如：成长组" autocomplete="off" value="${esc(state.lastName || '')}">
+      </div>
+      <div class="login-field">
+        <label for="lgPw">登录密码</label>
+        <input id="lgPw" type="password" placeholder="请输入小组密码" autocomplete="off">
+      </div>
+      <div class="login-msg" id="lgMsg">${state.loginMsg ? esc(state.loginMsg) : ''}</div>
+      <div class="login-actions">
+        <button class="primary-btn" id="lgSubmit">进入任务单</button>
+        <span class="hint">首次使用的小组可自动创建账号</span>
+      </div>
+      ${state.pendingGroup ? `
+      <div class="register-panel">
+        <span>小组“${esc(state.pendingGroup.name)}”尚未注册，是否创建该小组账号并使用当前密码登录？</span>
+        <div class="rp-actions">
+          <button class="primary-btn" id="lgCreate">创建并登录</button>
+          <button class="ghost-btn" id="lgCancelCreate">换个名称</button>
+        </div>
+      </div>` : ''}
+      <div class="demo-hint">四个小组：<b>成长组</b> / <b>师长组</b> / <b>友情组</b> / <b>亲情组</b>，密码均为 <b>123456</b><br>提交的数据与素材包保存在云端，换手机、换电脑打开都是同一份。</div>
+      <p class="port-note">这里是学生端入口。教师请使用教师专用入口链接进入。</p>
+    `;
+    const submit = () => handleStudentLogin();
+    pane.querySelector('#lgSubmit').onclick = submit;
+    pane.querySelector('#lgName').onkeydown = e => { if (e.key === 'Enter') pane.querySelector('#lgPw').focus(); };
+    pane.querySelector('#lgPw').onkeydown = e => { if (e.key === 'Enter') submit(); };
+    if (state.pendingGroup) {
+      pane.querySelector('#lgCreate').onclick = createPendingGroup;
+      pane.querySelector('#lgCancelCreate').onclick = () => { state.pendingGroup = null; renderLoginPane(); };
+    }
+  } else {
+    pane.innerHTML = `
+      <h2>教师端登录</h2>
+      <p class="hint">查看全班各小组四课时提交情况、试听音频、导出数据</p>
+      <div class="login-field">
+        <label for="ttName">教师账号</label>
+        <input id="ttName" type="text" value="teacher" autocomplete="off">
+      </div>
+      <div class="login-field">
+        <label for="ttPw">登录密码</label>
+        <input id="ttPw" type="password" placeholder="请输入教师密码" autocomplete="off">
+      </div>
+      <div class="login-msg" id="lgMsg">${state.loginMsg ? esc(state.loginMsg) : ''}</div>
+      <div class="login-actions">
+        <button class="primary-btn" id="ttSubmit">进入教师端</button>
+      </div>
+      <div class="demo-hint">教师账号：<b>teacher</b> / <b>888888</b><br>教师端数据保存在云端，任何设备打开教师端都能看到同一份数据与素材包。</div>
+      <p class="port-note">这里是教师端入口，学生请使用学生专用入口链接进入。</p>
+    `;
+    const submit = () => handleTeacherLogin();
+    pane.querySelector('#ttSubmit').onclick = submit;
+    pane.querySelector('#ttPw').onkeydown = e => { if (e.key === 'Enter') submit(); };
+  }
+  state.loginTab = PORT;
+}
+function setLoginMsg(msg, ok) {
+  state.loginMsg = msg;
+  const el = document.getElementById('lgMsg');
+  if (el) { el.textContent = msg; el.className = 'login-msg' + (ok ? ' ok' : ''); }
+}
+function handleStudentLogin() {
+  const nameEl = document.getElementById('lgName'), pwEl = document.getElementById('lgPw');
+  const name = nameEl.value.trim(), pw = pwEl.value.trim();
+  if (!name || !pw) { setLoginMsg('请填写小组名称和密码'); return; }
+  if (pw.length < 4) { setLoginMsg('密码至少 4 位'); return; }
+  const g = state.groups.find(x => x.name === name);
+  if (g) {
+    if (g.password !== pw) { setLoginMsg('密码不正确，请重新输入'); return; }
+    state.lastName = name; state.loginMsg = ''; state.pendingGroup = null;
+    enterStudent(name);
+    return;
+  }
+  state.pendingGroup = { name, password: pw };
+  state.lastName = name;
+  renderLoginPane();
+  setLoginMsg('该小组尚未注册，请确认后创建账号', true);
+}
+async function createPendingGroup() {
+  const p = state.pendingGroup;
+  if (!p) return;
+  const g = { name: p.name, password: p.password, createdAt: Date.now() };
+  await Store.put('groups', g);
+  await refreshData();
+  state.pendingGroup = null; state.loginMsg = ''; state.lastName = p.name;
+  toast('小组账号已创建');
+  enterStudent(p.name);
+}
+function handleTeacherLogin() {
+  const acc = document.getElementById('ttName').value.trim();
+  const pw = document.getElementById('ttPw').value.trim();
+  if (acc !== TEACHER_ACCOUNT || pw !== TEACHER_PASSWORD) {
+    setLoginMsg('教师账号或密码不正确');
+    return;
+  }
+  state.loginMsg = '';
+  state.user = { role: 'teacher', name: 'teacher' };
+  state.teacherUser = state.user;
+  state.preview.active = false;
+  state.view = 'teacher';
+  render();
+}
+function enterStudent(name) {
+  state.user = { role: 'student', name };
+  state.preview.active = false;
+  state.view = 'student';
+  state.lesson = 1;
+  state.form = {};
+  ensureForm(1);
+  render();
+}
+
+/* =========================================================
+   7. 视图渲染入口
+   ========================================================= */
+function render() {
+  const loginView = document.getElementById('loginView');
+  const studentView = document.getElementById('studentView');
+  const teacherView = document.getElementById('teacherView');
+  loginView.hidden = state.view !== 'login';
+  studentView.hidden = state.view !== 'student';
+  teacherView.hidden = state.view !== 'teacher';
+
+  const chipText = document.getElementById('identityText');
+  const logoutBtn = document.getElementById('logoutBtn');
+  if (state.user) {
+    if (state.user.role === 'teacher') chipText.textContent = '教师端 · teacher';
+    else if (state.preview.active) chipText.textContent = '教师预览 · ' + state.user.name;
+    else chipText.textContent = '小组 · ' + state.user.name;
+    logoutBtn.hidden = false;
+  } else {
+    chipText.textContent = '未登录';
+    logoutBtn.hidden = true;
+  }
+
+  if (state.view === 'login') renderLoginPane();
+  else if (state.view === 'student') renderStudent();
+  else renderTeacher();
+}
+
+/* ---------- 课堂二维码 ---------- */
+const APP_SHARE_URL = 'https://4mrf2mr5s0cmv.doubao.link/app/app_17m39exma1m';
+function portShareUrl(port) {
+  const base = /^http/i.test(location.protocol) ? location.origin + location.pathname : APP_SHARE_URL;
+  return base + '?port=' + (port || 'student');
+}
+function studentShareUrl() { return portShareUrl('student'); }
+let QR_CACHE = null;
+function qrSvgHtml(url) {
+  if (QR_CACHE && QR_CACHE.url === url) return QR_CACHE.svg;
+  try {
+    const qr = qrcode(0, 'M');
+    qr.addData(url);
+    qr.make();
+    const svg = qr.createSvgTag({ cellSize: 6, margin: 8, scalable: true });
+    QR_CACHE = { url, svg };
+    return svg;
+  } catch (e) {
+    console.warn('QR fail', e);
+    return '<span style="font-size:12px;color:#8B7A66;text-align:center">二维码生成失败，请手动输入下方链接</span>';
+  }
+}
+function saveQrOpen() {
+  try {
+    localStorage.setItem('sfh_qr_open', state.qrOpen ? '1' : '0');
+    localStorage.setItem('sfh_tqr_open', state.tQrOpen ? '1' : '0');
+  } catch (e) {}
+}
+function teacherQrCardHtml() {
+  const url = portShareUrl('teacher');
+  if (!state.tQrOpen) {
+    return `<div class="qr-collapsed"><button type="button" class="ghost-btn" id="tQrOpen">▣ 显示教师端二维码</button><span class="qr-collapsed-url">${esc(url)}</span></div>`;
+  }
+  return `
+    <section class="qr-card compact" id="tQrCard">
+      <div class="qr-box">${qrSvgHtml(url)}</div>
+      <div class="qr-info">
+        <span class="kicker"><span>教师端入口 · 扫码使用</span></span>
+        <h3>手机 / 平板扫码，直接进入教师端（不经过学生端）</h3>
+        <p>适合在教室走动时用手机查看各组提交、播放音频视频；数据存在云端，手机与电脑看到的完全同步。</p>
+        <div class="qr-line">
+          <code>${esc(url)}</code>
+          <button type="button" class="ghost-btn" id="tQrCopy">复制链接</button>
+          <button type="button" class="ghost-btn" id="tQrClose">收起二维码</button>
+        </div>
+      </div>
+    </section>`;
+}
+function qrCardHtml() {
+  const url = studentShareUrl();
+  if (!state.qrOpen) {
+    return `<div class="qr-collapsed"><button type="button" class="ghost-btn" id="qrOpen">▣ 显示课堂二维码</button><span class="qr-collapsed-url">${esc(url)}</span></div>`;
+  }
+  return `
+    <section class="qr-card" id="qrCard">
+      <div class="qr-box">${qrSvgHtml(url)}</div>
+      <div class="qr-info">
+        <span class="kicker"><span>课堂扫码 · 学生端入口</span></span>
+        <h3>手机扫码 → 选择小组 → 输入密码，就能开始填写</h3>
+        <p>扫码进入的是<b>学生端</b>（不会进入教师端）。任务单保存在云端，任何设备打开都是同一份；同一小组多人共用一台设备时，退出登录再登录即可继续。</p>
+        <div class="qr-line">
+          <code>${esc(url)}</code>
+          <button type="button" class="ghost-btn" id="qrCopy">复制链接</button>
+          <button type="button" class="ghost-btn" id="qrClose">收起二维码</button>
+        </div>
+      </div>
+    </section>`;
+}
+async function copyShareLink(port) {
+  const url = portShareUrl(port || 'student');
+  try {
+    await navigator.clipboard.writeText(url);
+    toast('链接已复制，可发给学生或投屏');
+  } catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); toast('链接已复制，可发给学生或投屏'); }
+    catch (_) { toast('复制失败，请手动长按链接复制', 'err'); }
+    ta.remove();
+  }
+}
+
+/* ---------- 学生端渲染 ---------- */
+function renderStudent() {
+  const el = document.getElementById('studentView');
+  const groupName = state.user.name;
+  const doneCount = LESSONS.filter(l => getSub(groupName, l.id)).length;
+  const lesson = lessonById(state.lesson);
+  const vals = ensureForm(state.lesson);
+  const sub = getSub(groupName, state.lesson);
+
+  const tabs = LESSONS.map(l => {
+    const s = getSub(groupName, l.id);
+    return `
+      <div class="tab ${l.id === state.lesson ? 'on' : ''}" data-tab="${l.id}">
+        <div class="tab-no"><span>LESSON 0${l.id}</span><span>${s ? '第' + s.version + '版' : '待完成'}</span></div>
+        <span class="tab-name">${l.tab} · ${l.short}</span>
+        <span class="tab-status ${s ? 'done' : ''}"><i class="sdot"></i><span>${s ? '已提交' : '未提交'}</span></span>
+      </div>`;
+  }).join('');
+
+  el.innerHTML = `
+    ${state.preview.active ? `
+      <div class="preview-banner">
+        <span>教师预览模式：当前以「${esc(groupName)}」身份查看学生端界面，此处的提交会真实写入该小组记录。</span>
+        <button class="ghost-btn" id="exitPreview">返回教师管理视图</button>
+      </div>` : ''}
+
+    <section class="student-head paper-card">
+      <div class="sh-left">
+        <span class="kicker"><span>课后任务单 · 小组 ${esc(groupName)}</span></span>
+        <h2>十四岁生日会节目方案设计</h2>
+        <p>四个课时依次推进：从一段童年声音，到一场属于你们的节目。</p>
+      </div>
+      <div class="sh-right">
+        <div class="ring-wrap">
+          <div class="ring" style="--p:${doneCount * 25}"><b>${doneCount}<i>/4</i></b></div>
+          <div class="ring-text">
+            <strong>课时完成进度</strong>
+            <span>${doneCount === 4 ? '四个课时已全部提交' : '还有 ' + (4 - doneCount) + ' 个课时待完成'}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    ${state.preview.active ? '' : qrCardHtml()}
+    <nav class="lesson-tabs">${tabs}</nav>
+
+    <section class="lesson-panel paper-card">
+      <div class="lesson-head">
+        <div class="lesson-no"><span>第${CN_NUM[lesson.id - 1]}课时 · 课后任务</span></div>
+        <h3 class="lesson-title">${esc(lesson.title)}</h3>
+        <div class="lesson-meta">
+          ${sub
+            ? `<span class="pill done">已提交 · 第 ${sub.version} 版</span><span>可继续修改，提交后自动覆盖为最新版本</span>`
+            : `<span class="pill">尚未提交</span><span>可多次修改，每次提交自动覆盖本课时最新记录</span>`}
+        </div>
+      </div>
+      <div class="lesson-intro"><span class="intro-mark">说明</span>${esc(lesson.intro)}</div>
+      ${materialBoxHtml(lesson.id)}
+      <div class="task-form" id="taskForm" data-lid="${lesson.id}">
+        ${lesson.fields.map(f => fieldHtml(lesson, f, vals)).join('')}
+      </div>
+      <div class="submit-bar">
+        <div class="submit-state">
+          <span>${sub ? '<b>已保存</b>　第 ' + sub.version + ' 版' : '本课时还没有提交记录'}</span>
+          <span>可随时再次修改并提交，系统会保留最新版本</span>
+        </div>
+        <button class="primary-btn" id="submitBtn">提交 / 更新本课时任务</button>
+      </div>
+    </section>
+  `;
+
+  // 事件绑定
+  el.querySelectorAll('[data-tab]').forEach(t => {
+    t.onclick = () => {
+      const id = Number(t.dataset.tab);
+      if (id === state.lesson) return;
+      state.lesson = id;
+      ensureForm(id);
+      renderStudent();
+    };
+  });
+  const ex = el.querySelector('#exitPreview');
+  if (ex) ex.onclick = exitPreview;
+
+  const form = el.querySelector('#taskForm');
+  form.addEventListener('input', onFormInput);
+  form.addEventListener('change', onFormChange);
+  form.addEventListener('click', onFormClick);
+  wireUploadZones(form);
+  const syncDraft = form.querySelector('[data-sync-draft]');
+  if (syncDraft) syncDraft.onclick = async (ev) => {
+    ev.preventDefault();
+    await refreshData();
+    renderStudent();
+    toast('已同步第三课时初稿');
+  };
+  wireMaterialBox(el.querySelector('#materialBox'));
+  const qrCopy = el.querySelector('#qrCopy');
+  if (qrCopy) qrCopy.onclick = () => copyShareLink();
+  const qrClose = el.querySelector('#qrClose');
+  if (qrClose) qrClose.onclick = () => { state.qrOpen = false; saveQrOpen(); renderStudent(); };
+  const qrOpen = el.querySelector('#qrOpen');
+  if (qrOpen) qrOpen.onclick = () => { state.qrOpen = true; saveQrOpen(); renderStudent(); };
+  el.querySelector('#submitBtn').onclick = submitLesson;
+}
+
+/* ---------- 课时素材包（学生端） ---------- */
+const MATERIAL_TYPES = { image: '图片素材', audio: '音频素材', video: '视频素材', text: '文字素材', file: '文档素材' };
+function scopeLabel(scope) {
+  return scope === 'all' ? '全课时' : '第' + (CN_NUM[Number(scope) - 1] || '') + '课时';
+}
+function materialsFor(lid) {
+  return state.materials.filter(m => m.scope === 'all' || String(m.scope) === String(lid));
+}
+function materialCardHtml(m, manage) {
+  const title = m.title || m.name || '未命名素材';
+  const head = `<div class="mat-tag-line"><span class="mat-tag">${MATERIAL_TYPES[m.type] || '素材'}</span><span class="mat-scope">${scopeLabel(m.scope)}</span></div>`;
+  const desc = m.desc ? `<span class="mat-desc">${esc(m.desc)}</span>` : '';
+  const del = manage ? `<button type="button" class="mat-del" data-del-mat="${esc(m.id)}">删除素材</button>` : '';
+  let inner = '';
+  if (m.type === 'image') {
+    inner = `<img class="mat-thumb" src="${m.dataUrl}" alt="${esc(title)}" data-zoom="${m.dataUrl}">
+      <div class="mat-body">${head}<span class="mat-name">${esc(title)}</span>${desc}${del}</div>`;
+  } else if (m.type === 'audio') {
+    inner = `<div class="mat-body">${head}<span class="mat-name">${esc(title)}</span>${desc}<audio controls preload="none" src="${m.dataUrl}"></audio>${del}</div>`;
+  } else if (m.type === 'video') {
+    inner = `<video class="mat-video" controls preload="metadata" src="${m.dataUrl}"></video>
+      <div class="mat-body">${head}<span class="mat-name">${esc(title)}</span>${desc}${del}</div>`;
+  } else if (m.type === 'text') {
+    inner = `<div class="mat-body">${head}<span class="mat-name">${esc(title)}</span>${desc}</div>
+      <div class="mat-text">${esc(m.body || '')}</div>${manage ? `<div class="mat-body">${del}</div>` : ''}`;
+  } else {
+    inner = `<div class="mat-body">${head}<a class="file-chip" href="${m.dataUrl}" download="${esc(m.name || title)}"><span>${esc(title)}</span><span>下载</span></a>${desc}${del}</div>`;
+  }
+  return `<div class="mat-card">${inner}</div>`;
+}
+function materialBoxHtml(lid) {
+  const list = materialsFor(lid);
+  return `<div class="material-box" id="materialBox" data-lid="${lid}">
+    <div class="mb-head">
+      <span class="mb-title"><span>课时素材包</span></span>
+      <span class="mb-tools">
+        <span class="mb-count">${list.length ? '共 ' + list.length + ' 个素材 · 老师上传后自动更新' : '暂无素材'}</span>
+        <button type="button" class="icon-btn" data-mb-refresh title="刷新素材">↻</button>
+      </span>
+    </div>
+    ${list.length
+      ? `<div class="mb-grid">${list.map(m => materialCardHtml(m)).join('')}</div>`
+      : `<div class="mat-empty">老师还没有上传本课时素材，素材包会实时出现在这里。</div>`}
+  </div>`;
+}
+function wireMaterialBox(box) {
+  if (!box) return;
+  const rf = box.querySelector('[data-mb-refresh]');
+  if (rf) rf.onclick = async () => {
+    await refreshData();
+    refreshMaterialBox();
+    toast('素材包已刷新');
+  };
+  box.querySelectorAll('[data-zoom]').forEach(img => {
+    img.onclick = () => openModal({
+      title: '素材预览', wide: true, hideCancel: true, okText: '关闭',
+      bodyHtml: `<img class="zoom-img" src="${img.dataset.zoom}" alt="">`
+    });
+  });
+}
+function refreshMaterialBox() {
+  const box = document.getElementById('materialBox');
+  if (!box) return;
+  const lid = Number(box.dataset.lid);
+  const wrap = document.createElement('div');
+  wrap.innerHTML = materialBoxHtml(lid);
+  const fresh = wrap.firstElementChild;
+  box.replaceWith(fresh);
+  wireMaterialBox(fresh);
+}
+
+/* ---------- 初稿 / 优化 对比表 ---------- */
+const CMP_KEYS = ['optName','optForm','optDuration','optRoleLeader','optRolePerformer','optRoleSound','optRoleArt','optRoleOther','optConcept','optArtForm','optAI'];
+const CMP_REQ = ['optName','optForm','optDuration','optRoleLeader','optRolePerformer','optRoleSound','optRoleArt','optConcept','optArtForm'];
+const CMP_ROLE_LABELS = [['负责人','optRoleLeader','如：林小满'],['表演者','optRolePerformer','姓名'],['音响师','optRoleSound','如：陈一鸣'],['艺术指导','optRoleArt','如：王老师'],['其他','optRoleOther','道具、灯光、PPT 等']];
+function compareDraft(name) {
+  const sub = getSub(name, 3);
+  const d = (sub && sub.data) || null;
+  if (!d) return null;
+  return {
+    name: (d.programName || '').trim(),
+    form: (d.formType || '').trim(),
+    duration: (d.duration || '').trim(),
+    roles: [['节目负责人', d.roleLeader], ['表演者', d.rolePerformer], ['音响师', d.roleSound], ['艺术指导', d.roleArt], ['其他', d.roleOther]].filter(x => String(x[1] == null ? '' : x[1]).trim()),
+    concept: (d.concept || '').trim()
+  };
+}
+function cmpInput(k, vals, ph, deco) {
+  const input = `<input class="cmp-input" type="text" data-k="${k}" value="${esc(vals[k] || '')}" placeholder="${esc(ph || '')}">`;
+  return deco ? `<div class="cmp-deco"><span>《</span>${input}<span>》</span></div>` : input;
+}
+function cmpArea(k, vals, ph, rows) {
+  return `<textarea class="cmp-textarea" rows="${rows || 3}" data-k="${k}" placeholder="${esc(ph || '')}">${esc(vals[k] || '')}</textarea>`;
+}
+function cmpText(v) { const t = String(v == null ? '' : v).trim(); return t ? esc(t) : '<span class="cmp-none">—</span>'; }
+function compareTableHtml(groupName, vals, mode) {
+  const teacher = mode === 'teacher';
+  const dr = compareDraft(groupName);
+  const draftName = dr && dr.name ? '《' + esc(dr.name) + '》' : cmpText('');
+  const draftRole = dr && dr.roles.length ? dr.roles.map(r => `<span class="cmp-role-line">- ${esc(r[0])}：${esc(r[1])}</span>`).join('') : cmpText('');
+  const note = !dr && !teacher ? `<div class="cmp-note">该小组尚未提交第三课时初稿，初稿列暂时为空。完成第三课时后，点上方“同步第三课时初稿”即可自动带入对照。</div>` : '';
+  const optName = teacher ? `<div class="cmp-plain">${cmpText(vals.optName)}</div>` : cmpInput('optName', vals, '优化后的节目名称', true);
+  const rolesOpt = teacher
+    ? CMP_ROLE_LABELS.map(r => `<span class="cmp-role-line">- ${r[0]}：${cmpText(vals[r[1]])}</span>`).join('')
+    : CMP_ROLE_LABELS.map(r => `<div class="cmp-role"><span>${r[0]}</span>${cmpInput(r[1], vals, r[2])}</div>`).join('');
+  return `<div class="field cmp-block" data-field="compare">
+    <div class="cmp-head"><span class="cmp-title">初稿 / 优化 对比<em class="req">*</em></span>${teacher ? '' : `<button type="button" class="cmp-sync" data-sync-draft>↻ 同步第三课时初稿</button>`}</div>
+    ${note}
+    <div class="cmp-wrap"><table class="cmp-table">
+      <thead><tr><th class="cmp-k">项目</th><th class="cmp-draft">初稿（第三课时）</th><th class="cmp-opt">优化（本课时）</th></tr></thead>
+      <tbody>
+        <tr><td class="cmp-k">节目名称</td><td class="cmp-draft">${draftName}</td><td class="cmp-opt">${optName}</td></tr>
+        <tr><td class="cmp-k">表演形式</td><td class="cmp-draft">${cmpText(dr && dr.form)}</td><td class="cmp-opt">${teacher ? cmpText(vals.optForm) : cmpInput('optForm', vals, '如：小合唱 + 朗诵')}</td></tr>
+        <tr><td class="cmp-k">时长</td><td class="cmp-draft">${cmpText(dr && dr.duration)}</td><td class="cmp-opt">${teacher ? cmpText(vals.optDuration) : cmpInput('optDuration', vals, '如：4 分 30 秒')}</td></tr>
+        <tr><td class="cmp-k">小组分工</td><td class="cmp-draft">${draftRole}</td><td class="cmp-opt">${rolesOpt}</td></tr>
+        <tr><td class="cmp-k">内容概述</td><td class="cmp-draft">${cmpText(dr && dr.concept)}</td><td class="cmp-opt">${teacher ? `<div class="cmp-plain">${cmpText(vals.optConcept)}</div>` : cmpArea('optConcept', vals, '围绕“……”的核心意象，讲述了……的故事，营造了……的氛围意境……/表达……情感基调；如今十四岁的我回望，我明白了……，表达了……情感递进', 5)}</td></tr>
+        <tr><td class="cmp-k">艺术表现形式</td><td class="cmp-draft"><span class="cmp-none">&#92;</span></td><td class="cmp-opt">${teacher ? `<div class="cmp-plain">${cmpText(vals.optArtForm)}</div>` : cmpArea('optArtForm', vals, '建议从配乐设计、表演处理、舞台道具等等方面思考', 2)}</td></tr>
+        <tr><td class="cmp-k">AI 工具使用</td><td class="cmp-draft"><span class="cmp-none">&#92;</span></td><td class="cmp-opt">${teacher ? `<div class="cmp-plain">${cmpText(vals.optAI)}</div>` : cmpArea('optAI', vals, '如：AI 辅助作词 / 编曲 / 生成歌曲小样，用到哪一步、效果如何', 2)}</td></tr>
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+/* ---------- 字段渲染 ---------- */
+function fieldHtml(lesson, f, vals) {
+  const lid = lesson.id;
+  const req = f.req ? '<em class="req">*</em>' : '';
+  const tipHtml = f.tip ? `<span class="field-tip">${esc(f.tip)}</span>` : '';
+  const errCls = '';
+  if (f.t === 'compare') return compareTableHtml(state.user ? state.user.name : '', vals, 'student');
+  if (f.t === 'text') {
+    const input = `<input class="paper-input" type="text" data-k="${f.k}" value="${esc(vals[f.k] || '')}" placeholder="${esc(f.ph || '')}">`;
+    return `
+      <div class="field ${errCls}" data-field="${f.k}">
+        <label class="field-label"><span>${esc(f.label)}</span>${req}</label>${tipHtml}
+        ${f.deco
+          ? `<div class="deco-input"><span class="deco">${f.deco[0]}</span>${input}<span class="deco">${f.deco[1]}</span></div>`
+          : input}
+      </div>`;
+  }
+  if (f.t === 'textArea') {
+    return `
+      <div class="field" data-field="${f.k}">
+        <label class="field-label"><span>${esc(f.label)}</span>${req}</label>${tipHtml}
+        <textarea class="paper-textarea" rows="${f.rows || 4}" data-k="${f.k}" placeholder="${esc(f.ph || '')}">${esc(vals[f.k] || '')}</textarea>
+      </div>`;
+  }
+  if (f.t === 'tags') {
+    const arr = vals[f.k] || [];
+    const single = false;
+    const tags = f.options.map(o => `
+      <label class="tag ${single ? 'radio' : ''} ${arr.includes(o) ? 'on' : ''}">
+        <input type="${single ? 'radio' : 'checkbox'}" data-k="${f.k}" value="${esc(o)}" ${arr.includes(o) ? 'checked' : ''} name="tg_${lid}_${f.k}">
+        <i class="box">✓</i><span>${esc(o)}</span>
+      </label>`).join('');
+    const otherChecked = arr.includes('其他');
+    return `
+      <div class="field" data-field="${f.k}">
+        <label class="field-label">${esc(f.label)}</label>
+        <div class="tag-group">${tags}
+          ${f.allowOther ? `
+          <label class="tag ${otherChecked ? 'on' : ''}">
+            <input type="checkbox" data-k="${f.k}" value="其他" ${otherChecked ? 'checked' : ''} name="tg_${lid}_${f.k}">
+            <i class="box">✓</i><span>其他</span>
+          </label>` : ''}
+        </div>
+        ${f.allowOther ? `
+        <div class="other-line ${otherChecked || (vals[f.k + '_other'] || '').trim() ? '' : 'hide'}" data-other-wrap="${f.k}">
+          <span>其他：</span><input type="text" data-k="${f.k}_other" value="${esc(vals[f.k + '_other'] || '')}" placeholder="${esc(f.otherPh || '请注明')}">
+        </div>` : ''}
+      </div>`;
+  }
+  if (f.t === 'blanks') {
+    return `
+      <div class="field wide" data-field="${f.k}">
+        <label class="field-label">${esc(f.label)}</label>
+        <div class="blank-grid">
+          ${f.items.map(it => `
+            <div class="blank-row">
+              <span class="blank-label">${esc(it.label)}${it.req === false ? '' : (f.req ? '<em class="req">*</em>' : '')}</span>
+              <input class="blank-input" type="text" data-k="${it.k}" value="${esc(vals[it.k] || '')}" placeholder="${esc(it.ph || '填写')}">
+            </div>`).join('')}
+        </div>
+      </div>`;
+  }
+  if (f.t === 'pair') {
+    return `
+      <div class="field wide" data-field="${f.k}">
+        <label class="field-label">${esc(f.label)}</label>
+        <div class="pair-grid">
+          ${f.keys.map((kk, i) => `
+            <div class="blank-row">
+              <span class="blank-label">${esc(f.keyLabels[i])}</span>
+              <input class="blank-input" type="text" data-k="${kk}" value="${esc(vals[kk] || '')}" placeholder="${esc(f.phs[i] || '')}">
+            </div>`).join('')}
+        </div>
+      </div>`;
+  }
+  if (f.t === 'files') {
+    const files = vals[f.k] || [];
+    return `
+      <div class="field wide" data-field="${f.k}">
+        <label class="field-label">${esc(f.label)}</label>${tipHtml}
+        <div class="uploader">
+          <div class="up-zone" data-zone="${f.k}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8C6D46" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 16V5m0 0l-4 4m4-4l4 4"/><path d="M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3"/>
+            </svg>
+            <div class="up-text">拖拽文件到此处，或<span class="up-link">点击选择文件</span></div>
+            <div class="up-hint">${esc(f.hint || '')}</div>
+            <input type="file" hidden data-fileinput="${f.k}" ${f.accept ? `accept="${f.accept}"` : ''} ${f.multiple ? 'multiple' : ''}>
+          </div>
+          <div class="up-progress hidden" data-progress="${f.k}">
+            <span data-pname>读取中…</span>
+            <div class="bar"><i></i></div>
+            <span data-ppct>0%</span>
+          </div>
+          <div class="file-list" data-filelist="${f.k}">
+            ${files.map((file, idx) => fileItemHtml(file, f.k, idx)).join('')}
+          </div>
+        </div>
+      </div>`;
+  }
+  return '';
+}
+
+function fileItemHtml(file, k, idx) {
+  const kind = fileKind(file);
+  const iconText = kind === 'audio' ? '音频' : kind === 'image' ? '图片' : kind === 'video' ? '视频' : '文件';
+  const thumb = kind === 'image' ? `<img class="thumb" src="${file.dataUrl}" alt="${esc(file.name)}">` : '';
+  const player = kind === 'audio'
+    ? `<audio controls preload="none" src="${file.dataUrl}"></audio>`
+    : kind === 'video'
+      ? `<video class="file-video" controls preload="none" src="${file.dataUrl}"></video>`
+      : `<span class="fi-meta">${esc((file.name.split('.').pop() || '').toUpperCase())} · ${sizeText(file.size)}</span>`;
+  return `
+    <div class="file-item" data-file="${k}" data-idx="${idx}">
+      <span class="fi-icon">${iconText}</span>
+      ${thumb}
+      <div class="fi-main">
+        <span class="fi-name">${esc(file.name)}</span>
+        ${player}
+      </div>
+      <button type="button" class="fi-del" data-act="delfile" data-k="${k}" data-idx="${idx}">删除重传</button>
+    </div>`;
+}
+
+/* ---------- 表单事件 ---------- */
+function onFormInput(e) {
+  const el = e.target;
+  const k = el.dataset ? el.dataset.k : null;
+  if (!k || el.type === 'file') return;
+  const lid = state.lesson;
+  const vals = ensureForm(lid);
+  if (el.type === 'checkbox' || el.type === 'radio') return;
+  vals[k] = el.value;
+  if (k.endsWith('_other')) {
+    const baseK = k.slice(0, -6);
+    const wrap = document.querySelector(`[data-other-wrap="${baseK}"]`);
+    if (wrap) wrap.classList.toggle('hide', !el.value.trim() && !(vals[baseK] || []).includes('其他'));
+    if (el.value.trim() && !(vals[baseK] || []).includes('其他')) {
+      vals[baseK] = (vals[baseK] || []).concat('其他');
+      const form = document.querySelector('#taskForm');
+      if (form) {
+        form.querySelectorAll(`input[type="checkbox"][data-k="${baseK}"]`).forEach(inp => {
+          if (inp.value === '其他') inp.checked = true;
+        });
+        refreshTagStyles(form);
+      }
+    }
+  }
+  const field = el.closest('.field');
+  if (field) field.classList.remove('err');
+}
+function onFormChange(e) {
+  const el = e.target;
+  if (el.type !== 'checkbox' && el.type !== 'radio') return;
+  const k = el.dataset.k;
+  if (!k) return;
+  const lid = state.lesson;
+  const vals = ensureForm(lid);
+  const form = document.querySelector('#taskForm');
+  if (el.type === 'checkbox') {
+    vals[k] = Array.from(form.querySelectorAll(`input[type="checkbox"][data-k="${k}"]:checked`)).map(x => x.value);
+    if (k.endsWith('_other') === false) {
+      const wrap = document.querySelector(`[data-other-wrap="${k}"]`);
+      if (wrap) {
+        const on = vals[k].includes('其他');
+        const otherVal = (vals[k + '_other'] || '').trim();
+        wrap.classList.toggle('hide', !on && !otherVal);
+      }
+    }
+  } else {
+    vals[k] = el.value;
+  }
+  refreshTagStyles(form);
+}
+function refreshTagStyles(form) {
+  if (!form) return;
+  form.querySelectorAll('.tag').forEach(lbl => {
+    const inp = lbl.querySelector('input');
+    if (!inp || inp.type === 'text' || inp.type === 'file') return;
+    lbl.classList.toggle('on', inp.checked);
+  });
+}
+function onFormClick(e) {
+  const del = e.target.closest('[data-act="delfile"]');
+  if (del) {
+    const k = del.dataset.k, idx = Number(del.dataset.idx);
+    const vals = ensureForm(state.lesson);
+    vals[k] = (vals[k] || []).filter((_, i) => i !== idx);
+    renderStudent();
+    toast('已删除，可重新上传');
+    return;
+  }
+  const zone = e.target.closest('[data-zone]');
+  if (zone) {
+    const input = zone.querySelector('input[data-fileinput]');
+    if (input && e.target.tagName !== 'INPUT') input.click();
+  }
+}
+function wireUploadZones(form) {
+  form.querySelectorAll('[data-zone]').forEach(zone => {
+    const k = zone.dataset.zone;
+    const input = zone.querySelector('input[data-fileinput]');
+    input.onchange = () => {
+      if (input.files && input.files.length) addFiles(k, input.files);
+      input.value = '';
+    };
+    ['dragenter', 'dragover'].forEach(ev => zone.addEventListener(ev, e => {
+      e.preventDefault(); e.stopPropagation(); zone.classList.add('drag');
+    }));
+    ['dragleave', 'drop'].forEach(ev => zone.addEventListener(ev, e => {
+      e.preventDefault(); e.stopPropagation(); zone.classList.remove('drag');
+    }));
+    zone.addEventListener('drop', e => {
+      if (e.dataTransfer && e.dataTransfer.files.length) addFiles(k, e.dataTransfer.files);
+    });
+  });
+}
+
+/* ---------- 上传处理 ---------- */
+async function addFiles(k, fileList) {
+  const lid = state.lesson;
+  const vals = ensureForm(lid);
+  const field = findField(lid, k);
+  if (!field) return;
+  const arr = vals[k] || [];
+  for (const file of Array.from(fileList)) {
+    if (file.size > MAX_FILE) {
+      toast(`「${file.name}」超过 20MB，请压缩或截取更短的片段后再上传`, 'err');
+      continue;
+    }
+    showProgress(k, file.name, 0);
+    try {
+      const dataUrl = await readFileAsDataURL(file, p => showProgress(k, file.name, p));
+      if (!field.multiple) arr.length = 0;
+      arr.push({ name: file.name, type: file.type || '', size: file.size, dataUrl });
+    } catch (err) {
+      toast('文件读取失败，请重试', 'err');
+    }
+  }
+  vals[k] = arr;
+  hideProgress(k);
+  renderStudent();
+  if (arr.length) toast(`已添加 ${arr.length} 个文件，记得点击下方提交保存`);
+}
+function showProgress(k, name, pct) {
+  const box = document.querySelector(`[data-progress="${k}"]`);
+  if (!box) return;
+  box.classList.remove('hidden');
+  const n = box.querySelector('[data-pname]');
+  if (n) {
+    const fname = name.length > 22 ? name.slice(0, 20) + '…' + name.slice(-4) : name;
+    n.textContent = '读取中：' + fname;
+  }
+  const bar = box.querySelector('.bar i');
+  if (bar) bar.style.width = pct + '%';
+  const p = box.querySelector('[data-ppct]');
+  if (p) p.textContent = pct + '%';
+}
+function hideProgress(k) {
+  const box = document.querySelector(`[data-progress="${k}"]`);
+  if (box) { box.classList.add('hidden'); const bar = box.querySelector('.bar i'); if (bar) bar.style.width = '0'; }
+}
+
+/* ---------- 提交 ---------- */
+async function submitLesson() {
+  const lid = state.lesson;
+  const lesson = lessonById(lid);
+  const vals = ensureForm(lid);
+  const missing = [];
+  lesson.fields.forEach(f => {
+    if (!f.req) return;
+    if (f.t === 'blanks') {
+      if (f.items.some(it => it.req !== false && !String(vals[it.k] == null ? '' : vals[it.k]).trim())) missing.push(f.k);
+      return;
+    }
+    if (f.t === 'pair') {
+      if (f.keys.some(kk => !String(vals[kk] == null ? '' : vals[kk]).trim())) missing.push(f.k);
+      return;
+    }
+    if (f.t === 'compare') {
+      if (CMP_REQ.some(kk => !String(vals[kk] == null ? '' : vals[kk]).trim())) missing.push(f.k);
+      return;
+    }
+    if (!String(vals[f.k] == null ? '' : vals[f.k]).trim()) missing.push(f.k);
+  });
+  const form = document.querySelector('#taskForm');
+  form.querySelectorAll('.field').forEach(el => el.classList.remove('err'));
+  if (missing.length) {
+    missing.forEach(k => {
+      const el = form.querySelector(`[data-field="${k}"]`);
+      if (el) el.classList.add('err');
+      const inp = form.querySelector(`[data-k="${k}"]`) || (el ? el.querySelector('input, textarea') : null);
+      if (inp && inp.type !== 'hidden') { try { inp.focus(); } catch (e) {} }
+    });
+    toast('请先填写带 * 的必填内容', 'err');
+    return;
+  }
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true; btn.textContent = '正在保存…';
+  try {
+    const prev = getSub(state.user.name, lid);
+    const record = {
+      id: `${state.user.name}::${lid}`,
+      groupName: state.user.name,
+      lesson: lid,
+      version: prev ? prev.version + 1 : 1,
+      submittedAt: prev ? prev.submittedAt : Date.now(),
+      updatedAt: Date.now(),
+      password: (state.groups.find(g => g.name === state.user.name) || {}).password || '',
+      data: deepClone(vals)
+    };
+    await Store.put('subs', record);
+    await refreshData();
+    renderStudent();
+    toast(prev ? `已更新保存（第 ${record.version} 版），可随时再次修改` : '已保存，可随时再次修改提交');
+  } catch (e) {
+    btn.disabled = false; btn.textContent = '提交 / 更新本课时任务';
+    toast('保存失败：存储空间可能不足，请尝试删除过大的音频', 'err');
+  }
+}
+
+/* =========================================================
+   8. 教师端渲染
+   ========================================================= */
+function renderTeacher() {
+  if (state.teacherPane === 'materials') { renderMaterialsPane(); return; }
+  const el = document.getElementById('teacherView');
+  const totalGroups = state.groups.length;
+  const totalSubs = state.subs.length;
+  const fullDone = state.groups.filter(g => LESSONS.every(l => getSub(g.name, l.id))).length;
+  let audioCount = 0;
+  state.subs.forEach(s => {
+    Object.keys(s.data || {}).forEach(k => {
+      const arr = s.data[k];
+      if (Array.isArray(arr)) audioCount += arr.filter(f => fileKind(f) === 'audio').length;
+    });
+  });
+
+  const tabs = teacherTop('manage');
+
+  const stats = `
+    <div class="stats-grid">
+      <div class="stat-card paper-card">
+        <div class="stat-label"><span>小组总数</span></div>
+        <div class="stat-value"><span>${totalGroups}</span><i>组</i></div>
+        <div class="stat-foot">可随时添加新的小组账号</div>
+      </div>
+      <div class="stat-card paper-card">
+        <div class="stat-label"><span>课时提交总数</span></div>
+        <div class="stat-value"><span>${totalSubs}</span><i>份</i></div>
+        <div class="stat-foot">含所有小组全部课时</div>
+      </div>
+      <div class="stat-card paper-card">
+        <div class="stat-label"><span>四课时全部完成</span></div>
+        <div class="stat-value"><span>${fullDone}</span><i>组</i></div>
+        <div class="stat-foot">${totalGroups ? Math.round(fullDone / totalGroups * 100) : 0}% 的小组已完成终稿</div>
+      </div>
+      <div class="stat-card paper-card">
+        <div class="stat-label"><span>音频 / 试听片段</span></div>
+        <div class="stat-value"><span>${audioCount}</span><i>个</i></div>
+        <div class="stat-foot">点击展开小组即可在线播放</div>
+      </div>
+    </div>`;
+
+  const lp = LESSONS.map(l => {
+    const n = state.subs.filter(s => s.lesson === l.id).length;
+    const pct = totalGroups ? Math.round(n / totalGroups * 100) : 0;
+    return `
+      <div class="lp-item">
+        <div class="lp-head"><span>${l.tab} · ${l.short}</span><b>${n}/${totalGroups}</b></div>
+        <div class="lp-bar"><i style="width:${pct}%"></i></div>
+        <span class="stat-foot">${pct}% 已提交</span>
+      </div>`;
+  }).join('');
+
+  el.innerHTML = `
+    ${tabs}
+    ${teacherQrCardHtml()}
+    ${stats}
+    <section class="lesson-progress paper-card">
+      <div class="section-title"><span>各课时提交进度</span></div>
+      <div class="lp-grid">${lp}</div>
+    </section>
+    <section class="toolbar paper-card">
+      <span class="section-title"><span>小组提交记录</span></span>
+      <select class="paper-select" id="tLesson">
+        <option value="all" ${state.tLesson === 'all' ? 'selected' : ''}>全部课时</option>
+        ${LESSONS.map(l => `<option value="${l.id}" ${String(state.tLesson) === String(l.id) ? 'selected' : ''}>${l.tab} · ${l.short}</option>`).join('')}
+      </select>
+      <input class="paper-input-box grow" id="tSearch" type="search" placeholder="搜索小组名称" value="${esc(state.tQ)}">
+      <button class="ghost-btn" id="tRefresh">实时刷新数据</button>
+      <button class="ghost-btn" id="tExport">导出全部数据(JSON)</button>
+      ${state.storage !== 'cloud' ? '<button class="ghost-btn" id="tMigrate">↑ 把本机数据同步到云端</button>' : ''}
+      <button class="ghost-btn" id="tImport">导入备份</button>
+      <button class="ghost-btn" id="tAddGroup">+ 添加小组</button>
+      <button class="ghost-btn danger-ghost" id="tReset">重置演示数据</button>
+    </section>
+    <div class="group-list" id="groupList">${groupListHtml()}</div>
+  `;
+
+  wireTeacherTop(el);
+  el.querySelector('#tLesson').onchange = e => { state.tLesson = e.target.value; document.getElementById('groupList').innerHTML = groupListHtml(); };
+  const search = el.querySelector('#tSearch');
+  search.oninput = e => {
+    state.tQ = e.target.value;
+    document.getElementById('groupList').innerHTML = groupListHtml();
+  };
+  el.querySelector('#tRefresh').onclick = async () => {
+    await refreshData();
+    renderTeacher();
+    toast('已同步最新提交数据');
+  };
+  el.querySelector('#tExport').onclick = exportAll;
+  const mig = el.querySelector('#tMigrate');
+  if (mig) mig.onclick = migrateLocalToCloud;
+  el.querySelector('#tImport').onclick = () => document.getElementById('importFile').click();
+  const tQrCopy = el.querySelector('#tQrCopy');
+  if (tQrCopy) tQrCopy.onclick = () => copyShareLink('teacher');
+  const tQrClose = el.querySelector('#tQrClose');
+  if (tQrClose) tQrClose.onclick = () => { state.tQrOpen = false; saveQrOpen(); renderTeacher(); };
+  const tQrOpenBtn = el.querySelector('#tQrOpen');
+  if (tQrOpenBtn) tQrOpenBtn.onclick = () => { state.tQrOpen = true; saveQrOpen(); renderTeacher(); };
+  el.querySelector('#tAddGroup').onclick = openAddGroup;
+  el.querySelector('#tReset').onclick = confirmReset;
+  wireGroupList();
+}
+
+function teacherTop(active) {
+  return `<div class="view-switch">
+    <div class="seg">
+      <button class="${active === 'manage' ? 'on' : ''}" data-pane="manage">教师管理视图</button>
+      <button class="${active === 'materials' ? 'on' : ''}" data-pane="materials">素材包</button>
+      <button data-pane="preview">学生端预览</button>
+    </div>
+    <span class="storage-chip"><i class="sdot"></i><span>存储模式：${state.storage === 'cloud' ? '云端同步' : state.storage === 'connecting' ? '连接云端中…' : (state.storage === 'idb' ? '本机 IndexedDB（云端未连接）' : '本机 localStorage')}</span>${state.storage !== 'cloud' ? ' <a href="#" id="tRetryCloud" style="color:#8a6a3a;text-decoration:underline;margin-left:6px">重试连接云端</a>' : ''}</span>
+  </div>`;
+}
+function wireTeacherTop(el) {
+  el.querySelectorAll('[data-pane]').forEach(b => {
+    b.onclick = () => {
+      const pane = b.dataset.pane;
+      if (pane === 'preview') { openPreviewPicker(); return; }
+      state.teacherPane = pane;
+      state.view = 'teacher';
+      state.preview.active = false;
+      if (state.teacherUser) state.user = state.teacherUser;
+      render();
+    };
+  });
+  const link = el.querySelector('#tRetryCloud');
+  if (link) link.onclick = (e) => {
+    e.preventDefault();
+    toast('正在重连云端…');
+    Store.upgradeToCloud().then(ok => { if (!ok) toast('还连不上云端，请检查网络后点这里再试一次', 'err'); });
+  };
+}
+
+function materialManageListHtml() {
+  if (!state.materials.length) {
+    return `<div class="mat-empty">素材包还是空的，先在上方添加图片、音频、视频或文字素材。</div>`;
+  }
+  const groups = [{ key: 'all', label: '全部课时' }].concat(LESSONS.map(l => ({ key: String(l.id), label: l.tab + ' · ' + l.short })));
+  return groups.map(g => {
+    const items = state.materials.filter(m => String(m.scope) === g.key);
+    if (!items.length) return '';
+    return `<div class="mm-group">
+      <h4><span>${g.label}</span><span class="mat-chip">${items.length} 个</span></h4>
+      <div class="mm-list">${items.map(m => materialCardHtml(m, true)).join('')}</div>
+    </div>`;
+  }).join('');
+}
+
+function renderMaterialsPane() {
+  const el = document.getElementById('teacherView');
+  const counts = { image: 0, audio: 0, video: 0, text: 0, file: 0 };
+  state.materials.forEach(m => { counts[m.type] = (counts[m.type] || 0) + 1; });
+  el.innerHTML = `
+    ${teacherTop('materials')}
+    <section class="toolbar paper-card">
+      <span class="section-title"><span>课时素材包</span></span>
+      <span class="mat-chip">共 ${state.materials.length} 个</span>
+      <span class="mat-chip">图片 ${counts.image}</span>
+      <span class="mat-chip">音频 ${counts.audio}</span>
+      <span class="mat-chip">视频 ${counts.video}</span>
+      <span class="mat-chip">文字 ${counts.text}</span>
+      <span class="mat-chip">文档 ${counts.file}</span>
+      <span class="grow"></span>
+      <button class="ghost-btn" id="matExport">导出素材包(JSON)</button>
+      <button class="ghost-btn" id="matImport">导入素材包</button>
+    </section>
+
+    <section class="mat-editor paper-card">
+      <div class="section-title"><span>添加素材</span></div>
+      <p class="stat-foot" style="margin-top:4px">上传后会自动出现在学生端对应课时的「课时素材包」中，学生端无需刷新页面。</p>
+      <div class="mat-form">
+        <label class="mf2"><span>适用课时</span>
+          <select id="matScope">
+            <option value="all">全部课时（四个课时都显示）</option>
+            ${LESSONS.map(l => `<option value="${l.id}">${l.tab} · ${l.short}</option>`).join('')}
+          </select>
+        </label>
+        <label class="mf2"><span>素材标题</span><input id="matTitle" type="text" placeholder="如：合唱《往日时光》范唱片段"></label>
+        <label class="mf2 wide"><span>文字素材正文（填写后会生成一条文字素材）</span>
+          <textarea id="matText" placeholder="可直接粘贴讲解、歌词、背景资料、课堂提示……"></textarea>
+        </label>
+        <div class="mf2 wide"><span>上传文件（图片 / 音频 / 视频 / 文档，可多选）</span>
+          <div class="up-mini" id="matUpZone">点击选择文件，或把文件拖到这里　·　支持 jpg / png / mp3 / wav / m4a / mp4 / pdf / doc 等，单个不超过 40MB</div>
+          <input type="file" id="matFile" hidden multiple accept="image/*,audio/*,video/*,.pdf,.doc,.docx,.ppt,.pptx,.txt">
+        </div>
+        <div class="wide mat-actions">
+          <button class="primary-btn" id="matAdd">添加到素材包</button>
+          <span class="stat-foot" id="matProg"></span>
+        </div>
+      </div>
+      <p class="stat-foot" style="margin-top:12px">素材包保存在云端。任何设备（学生手机、机房电脑）打开都会看到老师上传的同一份素材包。</p>
+    </section>
+
+    <section class="mat-manage paper-card">
+      <div class="section-title"><span>已上传素材</span></div>
+      ${materialManageListHtml()}
+    </section>
+  `;
+  wireTeacherTop(el);
+  el.querySelector('#matExport').onclick = exportMaterials;
+  el.querySelector('#matImport').onclick = () => document.getElementById('matImportFile').click();
+  bindMaterialForm(el);
+  wireMaterialDelete(el);
+}
+
+function bindMaterialForm(el) {
+  const zone = el.querySelector('#matUpZone');
+  const input = el.querySelector('#matFile');
+  zone.onclick = () => input.click();
+  ['dragenter', 'dragover'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.add('drag'); }));
+  ['dragleave', 'drop'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.remove('drag'); }));
+  zone.addEventListener('drop', e => {
+    if (!e.dataTransfer || !e.dataTransfer.files.length) return;
+    const dt = new DataTransfer();
+    Array.from(e.dataTransfer.files).forEach(f => dt.items.add(f));
+    input.files = dt.files;
+    showPickedFiles(zone, input);
+  });
+  input.onchange = () => { if (input.files.length) showPickedFiles(zone, input); };
+  el.querySelector('#matAdd').onclick = () => addMaterialsFromForm(el);
+}
+function showPickedFiles(zone, input) {
+  const names = Array.from(input.files).map(f => f.name);
+  zone.textContent = '已选择 ' + names.length + ' 个文件：' + names.join('、');
+}
+async function addMaterialsFromForm(el) {
+  const scope = el.querySelector('#matScope').value;
+  const title = el.querySelector('#matTitle').value.trim();
+  const text = el.querySelector('#matText').value.trim();
+  const input = el.querySelector('#matFile');
+  const files = Array.from(input.files || []);
+  if (!files.length && !text) { toast('请填写文字素材，或选择要上传的文件', 'err'); return; }
+  const prog = el.querySelector('#matProg');
+  const btn = el.querySelector('#matAdd');
+  btn.disabled = true;
+  let added = 0;
+  try {
+    if (text && !files.length) {
+      await Store.put('materials', {
+        id: 'mat_' + Date.now() + '_t' + Math.random().toString(36).slice(2, 6),
+        scope, type: 'text', title: title || '文字素材', body: text,
+        createdAt: Date.now(), updatedAt: Date.now()
+      });
+      added++;
+    }
+    for (let i = 0; i < files.length; i++) {
+      const f = files[i];
+      if (f.size > MAX_MAT) { toast(`「${f.name}」超过 40MB，请压缩后再上传`, 'err'); continue; }
+      const kind = fileKind(f);
+      const pct = p => { prog.textContent = `正在读取 ${i + 1}/${files.length}：${f.name} ${p}%`; };
+      pct(0);
+      const dataUrl = await readFileAsDataURL(f, pct);
+      let name = title ? title : f.name.replace(/\.[^.]+$/, '');
+      if (files.length > 1 && title) name = `${title}（${i + 1}）`;
+      await Store.put('materials', {
+        id: 'mat_' + Date.now() + '_' + i + Math.random().toString(36).slice(2, 6),
+        scope, type: kind, title: name, desc: files.length ? text : '',
+        name: f.name, mime: f.type || '', size: f.size, dataUrl,
+        createdAt: Date.now(), updatedAt: Date.now()
+      });
+      added++;
+    }
+    await refreshData();
+    if (!added) { btn.disabled = false; prog.textContent = ''; return; }
+    toast(`已添加 ${added} 个素材，学生端即可查看`);
+    renderMaterialsPane();
+    const sc = document.getElementById('matScope');
+    if (sc) sc.value = scope;
+  } catch (e) {
+    toast('保存素材失败，可能是浏览器存储空间不足', 'err');
+    btn.disabled = false;
+    prog.textContent = '';
+  }
+}
+function wireMaterialDelete(el) {
+  el.querySelectorAll('[data-del-mat]').forEach(b => {
+    b.onclick = () => {
+      const id = b.dataset.delMat;
+      const m = state.materials.find(x => x.id === id);
+      openModal({
+        title: '删除素材',
+        desc: `将删除素材「${m ? (m.title || m.name || '') : ''}」，学生端会同步消失。`,
+        okText: '确认删除', danger: true,
+        onOk: async () => {
+          await Store.remove('materials', 'id', id);
+          await refreshData();
+          renderMaterialsPane();
+          toast('已删除素材');
+        }
+      });
+    };
+  });
+}
+function exportMaterials() {
+  const stamp = new Date(), p = n => String(n).padStart(2, '0');
+  download(`岁月芳华素材包_${stamp.getFullYear()}${p(stamp.getMonth() + 1)}${p(stamp.getDate())}.json`,
+    JSON.stringify({ app: '岁月芳华 素材包', exportedAt: new Date().toISOString(), materials: state.materials }, null, 2));
+  toast('已导出素材包（含图片 / 音视频）');
+}
+async function importMaterials(file) {
+  try {
+    const obj = JSON.parse(await file.text());
+    if (!obj || !Array.isArray(obj.materials)) { toast('素材包文件格式不正确', 'err'); return; }
+    let cnt = 0;
+    for (const m of obj.materials) {
+      if (!m || !m.id || !m.type) continue;
+      await Store.put('materials', m);
+      cnt++;
+    }
+    await refreshData();
+    renderMaterialsPane();
+    toast(`已导入 ${cnt} 个素材`);
+  } catch (e) {
+    toast('导入素材包失败：文件无法解析', 'err');
+  }
+}
+
+function filteredGroups() {
+  let list = state.groups.slice();
+  if (state.tLesson !== 'all') list = list.filter(g => getSub(g.name, Number(state.tLesson)));
+  const q = (state.tQ || '').trim();
+  if (q) list = list.filter(g => g.name.includes(q));
+  return list;
+}
+
+function groupListHtml() {
+  const list = filteredGroups();
+  if (!state.groups.length) {
+    return `<div class="paper-card empty-state"><b>还没有小组账号</b>点击上方「+ 添加小组」创建，或使用「重置演示数据」恢复默认小组。</div>`;
+  }
+  if (!list.length) {
+    return `<div class="paper-card empty-state"><b>没有匹配的小组</b>试试更换筛选课时或清空搜索关键词。</div>`;
+  }
+  return list.map(g => {
+    const subs = groupSubs(g.name);
+    const latest = subs.reduce((m, s) => Math.max(m, s.updatedAt || 0), 0);
+    const open = state.open === g.name;
+    const dots = LESSONS.map(l => {
+      const s = getSub(g.name, l.id);
+      return `<span class="gc-dot ${s ? 'done' : ''}"><i></i><span>${l.tab} ${s ? '已交' : '未交'}</span></span>`;
+    }).join('');
+    return `
+      <div class="group-card paper-card ${open ? 'open' : ''}" data-group="${esc(g.name)}">
+        <div class="gc-head" data-toggle="${esc(g.name)}">
+          <div class="gc-name"><span class="avatar">${esc(g.name.slice(0, 1))}</span><span>${esc(g.name)}</span></div>
+          <div class="gc-dots">${dots}</div>
+          <span class="gc-meta">${latest ? '最近更新 ' + fmtTime(latest) : '暂无提交'}</span>
+          <div class="gc-actions">
+            <button class="icon-btn" data-del="${esc(g.name)}" title="删除该小组及其提交记录">✕</button>
+            <span class="chev">▾</span>
+          </div>
+        </div>
+        ${open ? `<div class="gc-body">${groupDetailHtml(g.name)}</div>` : ''}
+      </div>`;
+  }).join('');
+}
+
+function groupDetailHtml(name) {
+  const g = state.groups.find(x => x.name === name);
+  const head = `<div class="group-account"><span>小组账号：<b>${esc(name)}</b></span><span>登录密码：<b>${esc(g ? g.password : '—')}</b></span><span>提交记录保存在云端，任何设备同步</span></div>`;
+  return head + LESSONS.map(l => {
+    const s = getSub(name, l.id);
+    if (!s) {
+      return `
+        <div class="sub-block">
+          <div class="sb-head"><span class="sb-lesson"><span>${l.tab} · ${l.short}</span></span><span class="sb-status">未提交</span></div>
+          <div class="sb-empty">该小组尚未提交本课时任务</div>
+        </div>`;
+    }
+    return `
+      <div class="sub-block">
+        <div class="sb-head">
+          <span class="sb-lesson"><span>${l.tab} · ${l.short}</span></span>
+          <span class="sb-status done">第 ${s.version} 版 · 更新于 ${fmtTime(s.updatedAt)} · 首次提交 ${fmtTime(s.submittedAt)}</span>
+        </div>
+        <div class="sb-fields">${detailFieldsHtml(l, s.data || {}, name)}</div>
+      </div>`;
+  }).join('');
+}
+
+function detailFieldsHtml(l, data, groupName) {
+  return l.fields.map(f => {
+    if (f.t === 'compare') return compareTableHtml(groupName || '', data || {}, 'teacher');
+    if (f.t === 'files') return filesBlockHtml(f, data[f.k] || []);
+    if (f.t === 'tags') {
+      const arr = data[f.k] || [];
+      const other = (data[f.k + '_other'] || '').trim();
+      if (!arr.length && !other) return kvBlock(f.label, '（未选择）');
+      return `
+        <div class="kv block">
+          <span class="kv-k">${esc(f.label)}</span>
+          <div class="chip-row">
+            ${arr.filter(x => x !== '其他').map(x => `<span class="chip">${esc(x)}</span>`).join('')}
+            ${other ? `<span class="chip other">其他：${esc(other)}</span>` : (arr.includes('其他') ? `<span class="chip other">其他</span>` : '')}
+          </div>
+        </div>`;
+    }
+    if (f.t === 'blanks') {
+      return `
+        <div class="kv block">
+          <span class="kv-k">${esc(f.label)}</span>
+          <div class="mini-grid">
+            ${f.items.map(it => `<div class="mini"><span class="mini-k">${esc(it.label)}</span><span class="mini-v">${esc(data[it.k] || '—')}</span></div>`).join('')}
+          </div>
+        </div>`;
+    }
+    if (f.t === 'pair') {
+      return `
+        <div class="kv block">
+          <span class="kv-k">${esc(f.label)}</span>
+          <div class="mini-grid">
+            ${f.keys.map((kk, i) => `<div class="mini"><span class="mini-k">${esc(f.keyLabels[i])}</span><span class="mini-v">${esc(data[kk] || '—')}</span></div>`).join('')}
+          </div>
+        </div>`;
+    }
+    if (f.t === 'textArea') {
+      return `
+        <div class="kv block">
+          <span class="kv-k">${esc(f.label)}</span>
+          <p class="kv-p">${esc(data[f.k] || '（未填写）')}</p>
+        </div>`;
+    }
+    const prefix = f.deco ? f.deco[0] : '';
+    const suffix = f.deco ? f.deco[1] : '';
+    return `
+      <div class="kv">
+        <span class="kv-k">${esc(f.label)}</span>
+        <span class="kv-v">${esc(prefix + (data[f.k] || '（未填写）') + (data[f.k] ? suffix : ''))}</span>
+      </div>`;
+  }).join('');
+}
+function kvBlock(label, value) {
+  return `<div class="kv"><span class="kv-k">${esc(label)}</span><span class="kv-v">${esc(value)}</span></div>`;
+}
+function filesBlockHtml(f, files) {
+  if (!files.length) {
+    return `<div class="kv"><span class="kv-k">${esc(f.label)}</span><span class="kv-v" style="color:#8B7A66">（未上传）</span></div>`;
+  }
+  const audios = files.filter(x => fileKind(x) === 'audio');
+  const videos = files.filter(x => fileKind(x) === 'video');
+  const images = files.filter(x => fileKind(x) === 'image');
+  const others = files.filter(x => fileKind(x) === 'file');
+  return `
+    <div class="kv block">
+      <span class="kv-k">${esc(f.label)}</span>
+      <div class="file-block">
+        ${audios.map(a => `
+          <div class="audio-item">
+            <span class="ai-name">${esc(a.name)} · ${sizeText(a.size)}</span>
+            <audio controls preload="none" src="${a.dataUrl}"></audio>
+          </div>`).join('')}
+        ${videos.map(v => `
+          <div class="audio-item">
+            <span class="ai-name">${esc(v.name)} · ${sizeText(v.size)}</span>
+            <video class="file-video" controls preload="none" src="${v.dataUrl}"></video>
+          </div>`).join('')}
+        ${images.length ? `<div class="img-row">${images.map(img => `
+          <figure><img src="${img.dataUrl}" alt="${esc(img.name)}"><figcaption>${esc(img.name)}</figcaption></figure>`).join('')}</div>` : ''}
+        ${others.map(o => `
+          <a class="file-chip" href="${o.dataUrl}" download="${esc(o.name)}"><span>${esc(o.name)}</span><span>· ${sizeText(o.size)} · 下载</span></a>`).join('')}
+      </div>
+    </div>`;
+}
+
+function wireGroupList() {
+  const list = document.getElementById('groupList');
+  if (!list) return;
+  list.querySelectorAll('[data-toggle]').forEach(head => {
+    head.onclick = e => {
+      if (e.target.closest('[data-del]')) return;
+      const name = head.dataset.toggle;
+      state.open = state.open === name ? '' : name;
+      list.innerHTML = groupListHtml();
+      wireGroupList();
+    };
+  });
+  list.querySelectorAll('[data-del]').forEach(btn => {
+    btn.onclick = e => {
+      e.stopPropagation();
+      const name = btn.dataset.del;
+      openModal({
+        title: '删除小组',
+        desc: `将删除「${name}」的账号与全部四课时提交记录（含已上传音频），此操作不可恢复。`,
+        okText: '确认删除',
+        danger: true,
+        onOk: async () => {
+          await Store.remove('groups', 'name', name);
+          const subs = state.subs.filter(s => s.groupName === name);
+          for (const s of subs) await Store.remove('subs', 'id', s.id);
+          await refreshData();
+          if (state.open === name) state.open = '';
+          renderTeacher();
+          toast('已删除该小组');
+        }
+      });
+    };
+  });
+}
+
+/* ---------- 教师端操作 ---------- */
+function openPreviewPicker() {
+  const groups = state.groups.length ? state.groups : [{ name: '成长组' }];
+  openModal({
+    title: '学生端预览',
+    desc: '选择要预览的小组身份，进入后将看到该小组的四课时任务单界面。预览中的提交会真实保存。',
+    okText: '进入预览',
+    bodyHtml: `<div class="modal-body">
+      <label class="mf"><span>预览小组</span>
+        <select class="paper-select" id="pvGroup">${groups.map(g => `<option value="${esc(g.name)}">${esc(g.name)}</option>`).join('')}</select>
+      </label>
+    </div>`,
+    onOk: layer => {
+      const sel = layer.querySelector('#pvGroup');
+      enterPreview(sel ? sel.value : '成长组');
+    }
+  });
+}
+function enterPreview(name) {
+  if (!name) return;
+  state.teacherUser = state.teacherUser || state.user;
+  state.user = { role: 'student', name };
+  state.preview = { active: true, group: name };
+  state.view = 'student';
+  state.lesson = 1;
+  state.form = {};
+  ensureForm(1);
+  render();
+}
+function exitPreview() {
+  state.user = state.teacherUser || { role: 'teacher', name: 'teacher' };
+  state.preview.active = false;
+  state.view = 'teacher';
+  state.form = {};
+  render();
+}
+function openAddGroup() {
+  openModal({
+    title: '添加小组账号',
+    desc: '创建后请把小组名称与密码告知学生，登录后即可提交四课时任务。',
+    okText: '创建小组',
+    bodyHtml: `<div class="modal-body">
+      <label class="mf"><span>小组名称</span><input id="ngName" type="text" placeholder="如：第五小组" autocomplete="off"></label>
+      <label class="mf"><span>登录密码</span><input id="ngPw" type="text" placeholder="建议 6 位数字，如 123456" autocomplete="off"></label>
+    </div>`,
+    onOk: async layer => {
+      const name = (layer.querySelector('#ngName').value || '').trim();
+      const pw = (layer.querySelector('#ngPw').value || '').trim();
+      if (!name) { toast('请填写小组名称', 'err'); return false; }
+      if (pw.length < 4) { toast('密码至少 4 位', 'err'); return false; }
+      if (state.groups.some(g => g.name === name)) { toast('该小组名称已存在', 'err'); return false; }
+      await Store.put('groups', { name, password: pw, createdAt: Date.now() });
+      await refreshData();
+      renderTeacher();
+      toast('已创建小组「' + name + '」');
+    }
+  });
+}
+function exportAll() {
+  const payload = {
+    app: '第四单元·岁月芳华 课后任务提交系统',
+    exportedAt: new Date().toISOString(),
+    groups: state.groups,
+    submissions: state.subs,
+    materials: state.materials
+  };
+  const stamp = new Date();
+  const p = n => String(n).padStart(2, '0');
+  download(`岁月芳华任务数据_${stamp.getFullYear()}${p(stamp.getMonth() + 1)}${p(stamp.getDate())}_${p(stamp.getHours())}${p(stamp.getMinutes())}.json`,
+    JSON.stringify(payload, null, 2));
+  toast('已导出全部数据（JSON 备份含音频）');
+}
+async function importBackup(file) {
+  try {
+    const text = await file.text();
+    const obj = JSON.parse(text);
+    if (!obj || !Array.isArray(obj.groups) || !Array.isArray(obj.submissions)) {
+      toast('备份文件格式不正确', 'err'); return;
+    }
+    let groups = 0, subs = 0;
+    for (const g of obj.groups) {
+      if (!g || !g.name || !g.password) continue;
+      await Store.put('groups', { name: g.name, password: g.password, createdAt: g.createdAt || Date.now() });
+      groups++;
+    }
+    for (const s of obj.submissions) {
+      if (!s || !s.groupName || !s.lesson || !s.data) continue;
+      await Store.put('subs', {
+        id: `${s.groupName}::${s.lesson}`,
+        groupName: s.groupName, lesson: s.lesson,
+        version: s.version || 1,
+        submittedAt: s.submittedAt || Date.now(),
+        updatedAt: s.updatedAt || Date.now(),
+        data: s.data
+      });
+      subs++;
+    }
+    let mats = 0;
+    if (Array.isArray(obj.materials)) {
+      for (const m of obj.materials) {
+        if (!m || !m.id || !m.type) continue;
+        await Store.put('materials', m);
+        mats++;
+      }
+    }
+    await refreshData();
+    renderTeacher();
+    toast(`导入完成：${groups} 个小组、${subs} 份提交记录、${mats} 个素材`);
+  } catch (e) {
+    toast('导入失败：文件无法解析', 'err');
+  }
+}
+function confirmReset() {
+  openModal({
+    title: '重置演示数据',
+    desc: '将清空云端保存的全部小组、提交记录与素材包（含上传的音视频），恢复为「成长组 / 师长组 / 友情组 / 亲情组」四个小组和示例数据。此操作不可恢复。',
+    okText: '确认重置',
+    danger: true,
+    onOk: async () => {
+      await seedDefaults(true);
+      state.open = '';
+      render();
+      toast('已重置为演示数据');
+    }
+  });
+}
+
+/* =========================================================
+   9. 弹窗
+   ========================================================= */
+function openModal(opt) {
+  const layer = document.getElementById('modalLayer');
+  layer.innerHTML = `
+    <div class="modal-mask" data-mask>
+      <div class="modal paper-card ${opt.wide ? 'modal-wide' : ''}">
+        <div class="modal-head">
+          <h3>${esc(opt.title || '提示')}</h3>
+          <button class="icon-btn" data-close>✕</button>
+        </div>
+        ${opt.desc ? `<p class="modal-desc">${esc(opt.desc)}</p>` : ''}
+        ${opt.bodyHtml || ''}
+        <div class="modal-foot">
+          ${opt.hideCancel ? '' : '<button class="ghost-btn" data-close>取消</button>'}
+          <button class="primary-btn ${opt.danger ? 'danger' : ''}" data-ok>${esc(opt.okText || '确定')}</button>
+        </div>
+      </div>
+    </div>`;
+  layer.classList.add('show');
+  const close = () => { layer.innerHTML = ''; layer.classList.remove('show'); };
+  layer.querySelectorAll('[data-close]').forEach(b => { b.onclick = close; });
+  layer.querySelector('[data-mask]').onclick = e => { if (e.target.dataset.mask !== undefined) close(); };
+  const ok = layer.querySelector('[data-ok]');
+  ok.onclick = async () => {
+    ok.disabled = true;
+    let result = true;
+    try { result = opt.onOk ? await opt.onOk(layer) : true; }
+    catch (e) { toast('操作失败，请重试', 'err'); }
+    ok.disabled = false;
+    if (result !== false) close();
+  };
+}
+
+/* =========================================================
+   10. 数据读取与初始化
+   ========================================================= */
+function groupRank(name) {
+  const preset = GROUP_ORDER.indexOf(name);
+  if (preset >= 0) return preset + 1;
+  const m = String(name).match(/第([一二三四五六七八九十]+)小组/);
+  if (m) {
+    const map = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10 };
+    return map[m[1]] || 99;
+  }
+  return 99;
+}
+async function refreshData() {
+  try { await Store.sync(); } catch (e) { console.warn('[cloud] 同步失败', e && e.message); }
+  const groups = await Store.all('groups');
+  const subs = await Store.all('subs');
+  const materials = await Store.all('materials');
+  state.groups = groups.sort((a, b) => {
+    const ra = groupRank(a.name), rb = groupRank(b.name);
+    if (ra !== rb) return ra - rb;
+    return String(a.name).localeCompare(String(b.name), 'zh');
+  });
+  state.subs = subs;
+  state.materials = materials.sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+}
+
+function demoData() {
+  const now = Date.now(), DAY = 86400000;
+  return [
+    {
+      id: '成长组::1', groupName: '成长组', lesson: 1, version: 1,
+      submittedAt: now - DAY * 3, updatedAt: now - DAY * 2,
+      data: {
+        soundName: '翻书声 + 淡淡的雨声',
+        memory: '小学三年级的午后，教室窗外的雨下得很轻。我把语文课本翻到那篇《秋天的雨》，纸页有点潮，翻动的时候沙沙的。同桌在桌上画小人，铅笔敲着桌角。那时候觉得一节课好长，现在想起来，那是最安静的一段时光。',
+        files: []
+      }
+    },
+    {
+      id: '成长组::2', groupName: '成长组', lesson: 2, version: 1,
+      submittedAt: now - DAY, updatedAt: now - DAY,
+      data: {
+        musicName: '往日时光',
+        story: '和同桌在雨天翻书的那段小学时光。',
+        storyType: ['同伴友谊', '自我成长'], storyType_other: '',
+        storyMood: ['温暖治愈'], storyMood_other: '',
+        tempo: '中速偏慢，约 60~70 BPM', dynamics: '中弱（mf 以下），结尾渐弱',
+        melody: '旋律起伏平缓，长音多，句尾下行', rhythm: '节奏舒展，以四分、二分音符为主',
+        emotion: '怀旧、温柔、略带惆怅', mode: '大调（明亮中带暖意）',
+        timbre: '女中音 / 童声合唱', instrument: '钢琴 + 口风琴',
+        files: []
+      }
+    }
+  ];
+}
+
+function demoMaterials() {
+  const now = Date.now();
+  return [
+    {
+      id: 'mat_demo_1', scope: 'all', type: 'text',
+      title: '素材包使用说明',
+      body: '老师上传的图片、音频、视频与文字素材，会按课时出现在这里。课堂展示时可以直接点开图片看大图、在线播放音频与视频；教师端更新后，学生端会自动刷新。',
+      createdAt: now - 3600000, updatedAt: now - 3600000
+    },
+    {
+      id: 'mat_demo_2', scope: 2, type: 'text',
+      title: '第二课时 · 课堂提示',
+      body: '选配背景音乐时，先判断故事的情绪基调，再对照速度、力度、旋律、节奏、调式五个要素说明理由，避免只写“好听”“感动”。',
+      createdAt: now - 1800000, updatedAt: now - 1800000
+    }
+  ];
+}
+
+async function seedDefaults(withDemo) {
+  await Store.clearAll();
+  for (const g of DEFAULT_GROUPS) {
+    await Store.put('groups', { name: g.name, password: g.password, createdAt: Date.now() });
+  }
+  if (withDemo) {
+    for (const s of demoData()) await Store.put('subs', s);
+    for (const m of demoMaterials()) await Store.put('materials', m);
+  }
+  await refreshData();
+  state.form = {};
+}
+
+async function migrateLegacyGroups() {
+  let changed = false;
+  for (const g of state.groups.slice()) {
+    const nn = LEGACY_GROUPS[g.name];
+    if (!nn) continue;
+    if (state.groups.some(x => x.name === nn)) continue;
+    await Store.put('groups', { name: nn, password: g.password, createdAt: g.createdAt || Date.now() });
+    await Store.remove('groups', 'name', g.name);
+    changed = true;
+  }
+  for (const sub of state.subs.slice()) {
+    const nn = LEGACY_GROUPS[sub.groupName];
+    if (!nn) continue;
+    const exists = state.subs.some(x => x.groupName === nn && x.lesson === sub.lesson);
+    if (exists) continue;
+    await Store.remove('subs', 'id', sub.id);
+    await Store.put('subs', Object.assign({}, sub, { id: `${nn}::${sub.lesson}`, groupName: nn }));
+    changed = true;
+  }
+  if (changed) await refreshData();
+}
+
+
+/* =========================================================
+   跨域迁移：本机(doubao.link)数据 → 云端(webapps)
+   ========================================================= */
+const CLOUD_ORIGIN = 'https://sfhshare-eventual-swan-d2giy4u3j340f4c3f.webapps.tcloudbase.com';
+const ROW_KEYS = { groups: 'g:', subs: 's:', materials: 'm:' };
+
+async function collectLocalRows() {
+  const rows = [];
+  const groups = await Store.all('groups');
+  const subs = await Store.all('subs');
+  const mats = await Store.all('materials');
+  for (const g of groups) rows.push({ id: ROW_KEYS.groups + g.name, doc: g });
+  for (const x of subs) rows.push({ id: ROW_KEYS.subs + x.id, doc: x });
+  for (const m of mats) rows.push({ id: ROW_KEYS.materials + m.id, doc: m });
+  return rows;
+}
+
+async function migrateLocalToCloud() {
+  if (state.storage === 'cloud') { toast('当前已是云端模式，无需迁移'); return; }
+  let rows = [];
+  try { rows = await collectLocalRows(); } catch (e) { toast('读取本机数据失败'); return; }
+  if (!rows.length) { toast('本机没有可迁移的数据'); return; }
+  const path = (state.user && state.user.role === 'teacher') ? 'teacher' : 'teacher';
+  const w = window.open(CLOUD_ORIGIN + '/?port=' + path + '&migrate=1', 'sfh_migrate');
+  if (!w) { toast('浏览器拦截了弹窗，请允许弹窗后重试'); return; }
+  toast('正在把 ' + rows.length + ' 条本机数据传到云端…');
+  let sent = false, done = false;
+  const send = () => { if (sent) return; sent = true; try { w.postMessage({ type: 'sfh-migrate', rows: rows }, '*'); } catch (e) {} };
+  const onReady = e => { if (e.data && e.data.type === 'sfh-migrate-ready') send(); };
+  const onDone = e => {
+    if (!e.data || e.data.type !== 'sfh-migrate-done') return;
+    done = true;
+    window.removeEventListener('message', onReady);
+    window.removeEventListener('message', onDone);
+    if (e.data.error) toast('同步失败：' + e.data.error);
+    else toast('已同步 ' + e.data.count + ' 条到云端' + (e.data.failed ? '（失败 ' + e.data.failed + ' 条）' : ''));
+  };
+  window.addEventListener('message', onReady);
+  window.addEventListener('message', onDone);
+  setTimeout(send, 5000); // 兜底
+  setTimeout(() => {
+    if (!done) toast('云端连接较慢，数据可能仍在上传，稍后到新入口刷新查看');
+  }, 30000);
+}
+
+(window.__sfhMigrate = true);
+window.addEventListener('message', async function (e) {
+  const d = e.data || {};
+  if (d.type === 'sfh-migrate-ping') { try { e.source.postMessage({ type: 'sfh-migrate-ready' }, '*'); } catch (err) {} return; }
+  if (d.type !== 'sfh-migrate' || !Array.isArray(d.rows)) return;
+  let count = 0, failed = 0, error = '';
+  try {
+    toast('正在接收本机数据，共 ' + d.rows.length + ' 条…');
+  } catch (er) {}
+  try {
+    if (!window.CBX) throw new Error('云端 SDK 未加载');
+    if (!CloudStore.db) await Promise.race([
+      CloudStore.init(),
+      new Promise((_, rej) => setTimeout(() => rej(new Error('连接云端超时，请刷新本页后重试')), 20000))
+    ]);
+    for (const r of d.rows) {
+      const res = await CloudStore.db.from('sfh_docs').upsert([{ id: r.id, doc: r.doc, updated_at: new Date().toISOString() }]);
+      if (res.error) failed++; else { count++; CloudStore.cache.set(r.id, r.doc); CloudStore.meta.set(r.id, new Date().toISOString()); }
+    }
+    try { await refreshData(); render(); } catch (err2) {}
+  } catch (err) { error = err.message || String(err); }
+  try { e.source.postMessage({ type: 'sfh-migrate-done', count: count, failed: failed, error: error }, '*'); } catch (err) {}
+  if (count) toast('云端已收到本机数据 ' + count + ' 条');
+});
+
+if (/[?&]migrate=1/.test(location.search)) {
+  const ping = () => { try { if (window.opener) window.opener.postMessage({ type: 'sfh-migrate-ping' }, '*'); } catch (e) {} };
+  setTimeout(ping, 300); setTimeout(ping, 1200); setTimeout(ping, 2500);
+}
+
+function bindShellHandlers() {
+  const lo = document.getElementById('logoutBtn');
+  if (lo) lo.onclick = () => {
+    state.user = null; state.teacherUser = null;
+    state.preview.active = false;
+    state.view = 'login'; state.form = {}; state.open = ''; state.loginMsg = '';
+    state.pendingGroup = null; state.loginTab = PORT; state.teacherPane = 'manage';
+    render();
+  };
+  const if1 = document.getElementById('importFile');
+  if (if1) if1.onchange = e => { const f = e.target.files[0]; if (f) importBackup(f); e.target.value = ''; };
+  const if2 = document.getElementById('matImportFile');
+  if (if2) if2.onchange = e => { const f = e.target.files[0]; if (f) importMaterials(f); e.target.value = ''; };
+}
+
+async function init() {
+  try { state.qrOpen = localStorage.getItem('sfh_qr_open') !== '0'; state.tQrOpen = localStorage.getItem('sfh_tqr_open') !== '0'; } catch (e) {}
+  // 先渲染页面，避免连接云端期间白屏
+  state.storage = 'connecting';
+  bindShellHandlers();
+  try { render(); } catch (e) { console.warn(e); }
+
+  try {
+    state.storage = await Promise.race([
+      Store.init(),
+      new Promise((_, rej) => setTimeout(() => rej(new Error('连接云端超时')), 45000))
+    ]);
+  } catch (e) {
+    console.warn('[init] 云端连接失败，先用本机存储并在后台重试：', e && e.message);
+    if (!Store.impl) {
+      Store.impl = LocalStore;
+      try { await LocalStore.init(); } catch (e2) {}
+    }
+    state.storage = Store.impl === CloudStore ? 'cloud' : (LocalStore.mode || 'ls');
+  }
+  if (!Store.isCloud) Store.startCloudRetry();
+
+  try {
+    await refreshData();
+    await migrateLegacyGroups();
+    if (!state.groups.length) await seedDefaults(true);
+  } catch (e) { console.warn('[init] 数据加载失败：', e && e.message); }
+
+  bindShellHandlers();
+  render();
+
+    state.user = null; state.teacherUser = null;
+    state.preview.active = false;
+    state.view = 'login'; state.form = {}; state.open = ''; state.loginMsg = '';
+
+  // 学生端素材包实时同步
+  setInterval(async () => {
+    if (state.view !== 'student') return;
+    if (document.getElementById('modalLayer').classList.contains('show')) return;
+    try {
+      await Store.sync();
+      const mats = await Store.all('materials');
+      const sigOld = state.materials.map(m => m.id + ':' + (m.updatedAt || 0)).join('|');
+      const sigNew = mats.map(m => m.id + ':' + (m.updatedAt || 0)).join('|');
+      if (sigOld !== sigNew) {
+        state.materials = mats.sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+        refreshMaterialBox();
+        toast('老师更新了素材包');
+      }
+    } catch (e) {}
+  }, 8000);
+
+  // 教师端自动同步
+  setInterval(async () => {
+    if (state.view !== 'teacher' || !state.user || state.user.role !== 'teacher') return;
+    if (document.getElementById('modalLayer').classList.contains('show')) return;
+    const before = state.subs.reduce((m, s) => Math.max(m, s.updatedAt || 0), 0) + state.subs.length + state.groups.length;
+    await refreshData();
+    const after = state.subs.reduce((m, s) => Math.max(m, s.updatedAt || 0), 0) + state.subs.length + state.groups.length;
+    if (after !== before) {
+      const hadFocus = document.activeElement && document.activeElement.id === 'tSearch';
+      const caret = hadFocus ? document.activeElement.selectionStart : 0;
+      renderTeacher();
+      if (hadFocus) {
+        const s = document.getElementById('tSearch');
+        if (s) { s.focus(); try { s.setSelectionRange(caret, caret); } catch (e) {} }
+      }
+    }
+  }, 12000);
+}
+
+init();
+</script>
+
+
+</body></html>
